@@ -3,79 +3,64 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#08080A" />
-  <title>SPARTAN GYM — Ambey Nagar, Hazaribagh | Strength &amp; Conditioning</title>
-  <meta name="description" content="Spartan Gym, Near Ambey Nagar, Hazaribagh. 4.9★ rated unisex strength & conditioning gym with clean equipment, supportive coaching, and dedicated women's timings." />
+  <meta name="theme-color" content="#F4F1EA" />
+  <title>Spartan Gym — Ambey Nagar, Hazaribagh</title>
+  <meta name="description" content="Spartan Gym, near Ambey Nagar, Hazaribagh. 4.9 rated unisex strength and conditioning gym with clean equipment, coaching, and separate women's timings." />
   <script>
     (function () {
       var p = ['ht', 'tps:', '//'].join('');
       var h = ['fonts', 'googleapis', 'com'].join('.');
       var l = document.createElement('link');
       l.rel = 'stylesheet';
-      l.href = p + h + '/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap';
+      l.href = p + h + '/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap';
       document.head.appendChild(l);
     })();
   </script>
 
   <style>
     :root {
-      --bg: #08080A;
-      --bg-elev: #111115;
-      --card: #15151B;
-      --card-2: #1C1C24;
-      --ink: #F6F5F0;
-      --ink-soft: #B4B4C2;
-      --ink-dim: #767686;
-      --line: rgba(255, 255, 255, 0.09);
-      --line-hi: rgba(255, 255, 255, 0.20);
-      --ember: #FF4D1C;
-      --ember-2: #FF7847;
-      --gold: #F5B942;
-      --ok: #22C55E;
-      --warn: #F59E0B;
-      --f-disp: 'Bebas Neue', 'Impact', sans-serif;
-      --f-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      --f-mono: 'JetBrains Mono', ui-monospace, monospace;
-      --radius: 14px;
-      --radius-sm: 10px;
-      --max: 1160px;
+      --paper: #F4F1EA;
+      --paper-2: #ECE7DC;
+      --white: #FFFFFF;
+      --ink: #161614;
+      --ink-2: #4E4B45;
+      --muted: #7C7870;
+      --line: #DCD6CA;
+      --line-dark: #C4BDB0;
+      --oxblood: #9E2A22;
+      --oxblood-hover: #81211A;
+      --forest: #1E6B45;
+      --f-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+      --f-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --max: 1180px;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
-      background: var(--bg);
+      background: var(--paper);
       color: var(--ink);
-      -webkit-tap-highlight-color: transparent;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
       margin: 0;
       font-family: var(--f-sans);
-      background: var(--bg);
+      font-size: 15px;
+      line-height: 1.6;
+      background: var(--paper);
       color: var(--ink);
-      line-height: 1.55;
       overflow-x: hidden;
-      padding-bottom: 88px;
+      padding-bottom: 66px;
     }
 
     @media (min-width: 768px) {
       body { padding-bottom: 0; }
     }
 
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 60;
-      opacity: 0.032;
-      background-image: radial-gradient(rgba(255,255,255,0.6) 0.5px, transparent 0.5px);
-      background-size: 3px 3px;
-    }
-
-    img { display: block; max-width: 100%; }
+    img { display: block; width: 100%; height: auto; }
     a { color: inherit; text-decoration: none; }
     button, input { font-family: inherit; }
 
@@ -83,33 +68,42 @@
       width: 100%;
       max-width: var(--max);
       margin: 0 auto;
-      padding: 0 18px;
+      padding: 0 20px;
     }
 
-    .nav-shell {
-      position: fixed;
+    @media (min-width: 768px) {
+      .wrap { padding: 0 36px; }
+    }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    .kicker {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .kicker.accent { color: var(--oxblood); }
+
+    /* HEADER — flat architectural editorial bar */
+    .site-header {
+      position: sticky;
       top: 0;
-      left: 0;
-      right: 0;
       z-index: 50;
-      padding: 12px 14px;
+      background: rgba(244, 241, 234, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
     }
 
-    .nav-bar {
-      max-width: var(--max);
-      margin: 0 auto;
-      height: 58px;
-      padding: 0 14px;
-      border-radius: 999px;
-      background: rgba(12, 12, 16, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+    .header-inner {
+      height: 66px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 16px;
     }
 
     .brand {
@@ -118,1862 +112,1805 @@
       gap: 10px;
     }
 
-    .brand-shield {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--ember), #B8270A);
+    .brand-mark {
+      width: 28px;
+      height: 28px;
       display: grid;
       place-items: center;
-      box-shadow: 0 0 18px rgba(255, 77, 28, 0.45);
+      border: 1.5px solid var(--ink);
       flex-shrink: 0;
     }
 
-    .brand-word {
-      font-family: var(--f-disp);
-      font-size: 24px;
-      letter-spacing: 0.08em;
-      line-height: 1;
-      padding-top: 2px;
+    .brand-stack {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.08;
+    }
+
+    .brand-name {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .brand-city {
+      font-size: 10.5px;
+      color: var(--muted);
+      letter-spacing: 0.04em;
     }
 
     .nav-links {
       display: none;
       align-items: center;
-      gap: 24px;
+      gap: 28px;
       font-size: 13px;
-      font-weight: 600;
-      color: var(--ink-soft);
+      font-weight: 500;
+      color: var(--ink-2);
     }
 
-    .nav-links a { transition: color 0.18s; }
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.15s;
+    }
+
     .nav-links a:hover { color: var(--ink); }
 
-    @media (min-width: 860px) {
+    @media (min-width: 900px) {
       .nav-links { display: flex; }
     }
 
-    .nav-right {
+    .header-right {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 16px;
     }
 
-    .live-chip {
-      display: inline-flex;
+    .live-note {
+      display: none;
       align-items: center;
       gap: 7px;
-      padding: 6px 11px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.10);
-      font-family: var(--f-mono);
-      font-size: 10.5px;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      color: var(--ink);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-2);
       white-space: nowrap;
     }
 
-    .dot {
+    @media (min-width: 640px) {
+      .live-note { display: inline-flex; }
+    }
+
+    .status-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--ok);
-      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
-      animation: pulse 2s infinite;
+      background: var(--forest);
       flex-shrink: 0;
     }
 
-    .dot.closed {
-      background: var(--warn);
-      animation: none;
-      box-shadow: none;
-    }
+    .status-dot.closed { background: #9C6B21; }
 
-    @keyframes pulse {
-      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
-      70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
-    }
-
+    /* BUTTONS — restrained flat rectangular geometry */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       padding: 13px 22px;
-      border-radius: 999px;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 500;
       letter-spacing: 0.01em;
+      border-radius: 2px;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.18s ease, border-color 0.18s ease;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
       white-space: nowrap;
     }
 
-    .btn:active { transform: scale(0.98); }
-
-    .btn-ember {
-      background: linear-gradient(135deg, var(--ember), #E0350A);
-      color: #FFFFFF;
-      box-shadow: 0 10px 26px -6px rgba(255, 77, 28, 0.55);
+    .btn-dark {
+      background: var(--ink);
+      color: var(--white);
+      border-color: var(--ink);
     }
 
-    .btn-ember:hover {
-      background: linear-gradient(135deg, #FF5E30, #EA3D12);
-      box-shadow: 0 14px 32px -6px rgba(255, 77, 28, 0.72);
-      transform: translateY(-1px);
+    .btn-dark:hover {
+      background: var(--oxblood);
+      border-color: var(--oxblood);
     }
 
-    .btn-glass {
-      background: rgba(255, 255, 255, 0.07);
+    .btn-outline {
+      background: transparent;
       color: var(--ink);
-      border-color: rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(10px);
+      border-color: var(--line-dark);
     }
 
-    .btn-glass:hover {
-      background: rgba(255, 255, 255, 0.13);
-      border-color: rgba(255, 255, 255, 0.30);
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background: rgba(22, 22, 20, 0.04);
     }
 
-    .btn-sm { padding: 9px 16px; font-size: 12px; }
+    .btn-light {
+      background: var(--paper);
+      color: var(--ink);
+      border-color: var(--paper);
+    }
 
+    .btn-light:hover {
+      background: var(--white);
+    }
+
+    .btn-sm {
+      padding: 9px 15px;
+      font-size: 12.5px;
+    }
+
+    .link-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 2px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .link-arrow:hover {
+      color: var(--oxblood);
+      border-color: var(--oxblood);
+    }
+
+    /* HERO — Asymmetric Editorial Magazine Spread */
     .hero {
-      position: relative;
-      min-height: 94svh;
-      display: flex;
-      align-items: flex-end;
-      padding: 112px 0 46px;
-      overflow: hidden;
-      isolation: isolate;
+      padding: 40px 0 44px;
     }
 
-    .hero-media {
-      position: absolute;
-      inset: 0;
-      z-index: -2;
-    }
-
-    .hero-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 35%;
-      filter: contrast(1.08) saturate(0.88) brightness(0.56);
-      transform: scale(1.04);
-      animation: heroZoom 18s ease-out forwards;
-    }
-
-    @keyframes heroZoom {
-      from { transform: scale(1.08); }
-      to { transform: scale(1.0); }
-    }
-
-    .hero-scrim {
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background:
-        radial-gradient(circle at 82% 24%, rgba(255, 77, 28, 0.28), transparent 48%),
-        linear-gradient(180deg, rgba(8,8,10,0.68) 0%, rgba(8,8,10,0.32) 38%, rgba(8,8,10,0.92) 84%, #08080A 100%);
+    @media (min-width: 900px) {
+      .hero { padding: 64px 0 72px; }
     }
 
     .hero-grid {
       display: grid;
-      gap: 28px;
-      align-items: end;
-    }
-
-    @media (min-width: 920px) {
-      .hero { padding: 132px 0 64px; }
-      .hero-grid { grid-template-columns: 1.25fr 0.75fr; }
-    }
-
-    .rating-pill {
-      display: inline-flex;
+      gap: 36px;
       align-items: center;
-      gap: 8px;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: rgba(15, 15, 20, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(12px);
-      font-size: 12px;
-      font-weight: 600;
-      margin-bottom: 18px;
     }
-
-    .rating-pill .stars { color: var(--gold); letter-spacing: 1px; }
-    .rating-pill .sep { color: var(--ink-dim); }
-
-    h1.hero-title {
-      margin: 0;
-      font-family: var(--f-disp);
-      font-size: clamp(62px, 16.5vw, 124px);
-      line-height: 0.87;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-      text-shadow: 0 12px 36px rgba(0,0,0,0.55);
-    }
-
-    h1.hero-title .accent-line {
-      background: linear-gradient(90deg, #FF5A2C 0%, #FFB067 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero-sub {
-      margin: 18px 0 0;
-      max-width: 540px;
-      font-size: 15.5px;
-      color: #D0D0DC;
-      line-height: 1.65;
-    }
-
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 26px;
-    }
-
-    .hero-cta .btn { flex: 1 1 180px; }
-    @media (min-width: 520px) { .hero-cta .btn { flex: 0 0 auto; } }
-
-    .hero-card {
-      border-radius: var(--radius);
-      background: rgba(17, 17, 22, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      padding: 20px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-    }
-
-    .hero-card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
-    }
-
-    .badge-ember {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(255, 77, 28, 0.16);
-      border: 1px solid rgba(255, 77, 28, 0.42);
-      color: #FF8762;
-      font-family: var(--f-mono);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .hero-card h2 {
-      margin: 0 0 6px;
-      font-family: var(--f-disp);
-      font-size: 31px;
-      letter-spacing: 0.03em;
-      line-height: 1;
-    }
-
-    .hero-card p {
-      margin: 0 0 16px;
-      font-size: 13px;
-      color: var(--ink-soft);
-    }
-
-    .shift-mini {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .shift-pill {
-      padding: 11px 12px;
-      border-radius: var(--radius-sm);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--line);
-    }
-
-    .shift-pill span {
-      display: block;
-      font-family: var(--f-mono);
-      font-size: 9.5px;
-      color: var(--ink-dim);
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-    }
-
-    .shift-pill strong {
-      display: block;
-      font-size: 13px;
-      font-weight: 700;
-      margin-top: 2px;
-    }
-
-    .marquee {
-      background: var(--ember);
-      color: #09090B;
-      overflow: hidden;
-      padding: 11px 0;
-      border-top: 1px solid rgba(255,255,255,0.18);
-      border-bottom: 1px solid rgba(0,0,0,0.3);
-    }
-
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      gap: 28px;
-      animation: scrollTrack 24s linear infinite;
-      font-family: var(--f-disp);
-      font-size: 22px;
-      letter-spacing: 0.08em;
-      white-space: nowrap;
-    }
-
-    @keyframes scrollTrack {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
-    }
-
-    .stats-band {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--line);
-      background: linear-gradient(180deg, #0D0D11, #08080A);
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-    }
-
-    @media (min-width: 768px) {
-      .stats-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
-    }
-
-    .stat-box {
-      padding: 18px;
-      border-radius: var(--radius);
-      background: var(--card);
-      border: 1px solid var(--line);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .stat-box::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 36px;
-      height: 2px;
-      background: var(--ember);
-    }
-
-    .stat-val {
-      font-family: var(--f-disp);
-      font-size: 40px;
-      line-height: 1;
-      letter-spacing: 0.03em;
-    }
-
-    .stat-val em {
-      font-style: normal;
-      color: var(--ember);
-      font-size: 26px;
-    }
-
-    .stat-lbl {
-      margin-top: 4px;
-      font-size: 12px;
-      color: var(--ink-soft);
-      font-weight: 500;
-    }
-
-    section.sec {
-      padding: 64px 0;
-      position: relative;
-    }
-
-    @media (min-width: 768px) {
-      section.sec { padding: 88px 0; }
-    }
-
-    .sec-head {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 30px;
-    }
-
-    @media (min-width: 768px) {
-      .sec-head {
-        flex-direction: row;
-        align-items: flex-end;
-        justify-content: space-between;
-      }
-    }
-
-    .eyebrow {
-      font-family: var(--f-mono);
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--ember);
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    h2.sec-title {
-      margin: 4px 0 0;
-      font-family: var(--f-disp);
-      font-size: clamp(38px, 8.5vw, 60px);
-      line-height: 0.94;
-      letter-spacing: 0.025em;
-      text-transform: uppercase;
-    }
-
-    .sec-desc {
-      margin: 0;
-      max-width: 420px;
-      font-size: 14px;
-      color: var(--ink-soft);
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.in { opacity: 1; transform: translateY(0); }
-
-    .gallery-rail {
-      display: flex;
-      gap: 14px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      padding-bottom: 8px;
-      scrollbar-width: none;
-    }
-    .gallery-rail::-webkit-scrollbar { display: none; }
 
     @media (min-width: 900px) {
-      .gallery-rail {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        overflow: visible;
+      .hero-grid {
+        grid-template-columns: 1.02fr 0.98fr;
+        gap: 56px;
       }
     }
 
-    .zone-card {
-      position: relative;
-      flex: 0 0 80%;
-      min-height: 360px;
-      border-radius: var(--radius);
-      overflow: hidden;
-      scroll-snap-align: start;
-      border: 1px solid var(--line-hi);
-      background: var(--card);
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 20px;
-      isolation: isolate;
+    .hero-status-mobile {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-2);
+      margin-bottom: 16px;
     }
 
-    @media (min-width: 560px) { .zone-card { flex: 0 0 46%; } }
-    @media (min-width: 900px) { .zone-card { flex: auto; min-height: 400px; } }
+    @media (min-width: 640px) {
+      .hero-status-mobile { display: none; }
+    }
 
-    .zone-card img {
-      position: absolute;
-      inset: 0;
+    h1.hero-title {
+      margin: 14px 0 22px;
+      font-family: var(--f-serif);
+      font-weight: 400;
+      font-size: clamp(54px, 12.2vw, 94px);
+      line-height: 0.94;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    h1.hero-title em {
+      font-style: italic;
+      color: var(--oxblood);
+    }
+
+    .hero-lead {
+      margin: 0 0 30px;
+      max-width: 470px;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .hero-meta-note {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+
+    .hero-meta-note strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .hero-figure {
+      margin: 0;
+    }
+
+    .hero-img-frame {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #E2DDD2;
+    }
+
+    @media (min-width: 900px) {
+      .hero-img-frame { aspect-ratio: 4 / 4.4; }
+    }
+
+    .hero-img-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      z-index: -2;
-      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
-      filter: brightness(0.68) contrast(1.06);
+      object-position: center 35%;
+      filter: contrast(1.03) saturate(0.92);
     }
 
-    .zone-card:hover img {
-      transform: scale(1.07);
-      filter: brightness(0.8) contrast(1.08);
+    .fig-caption {
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 11.5px;
+      color: var(--muted);
     }
 
-    .zone-card::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background: linear-gradient(180deg, rgba(8,8,10,0.12) 0%, rgba(8,8,10,0.35) 45%, rgba(8,8,10,0.95) 100%);
+    /* LEDGER STRIP (replaces flashing marquee) */
+    .ledger {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
     }
 
-    .zone-tag {
-      position: absolute;
-      top: 14px;
-      left: 14px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      background: rgba(8, 8, 10, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(8px);
-      font-family: var(--f-mono);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      color: var(--ember-2);
-    }
-
-    .zone-card h3 {
-      margin: 0 0 6px;
-      font-family: var(--f-disp);
-      font-size: 32px;
-      line-height: 0.96;
-      letter-spacing: 0.03em;
-    }
-
-    .zone-card p {
-      margin: 0;
-      font-size: 13px;
-      color: #CFCFDA;
-      line-height: 1.5;
-    }
-
-    .pass-studio {
+    .ledger-grid {
       display: grid;
-      gap: 24px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 768px) {
+      .ledger-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .ledger-cell {
+      padding: 26px 18px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 768px) {
+      .ledger-cell {
+        padding: 32px 26px;
+        border-bottom: none;
+      }
+      .ledger-cell:first-child { padding-left: 0; }
+      .ledger-cell:last-child { border-right: none; padding-right: 0; }
+    }
+
+    .ledger-cell:nth-child(2n) { border-right: none; }
+    @media (min-width: 768px) {
+      .ledger-cell:nth-child(2n) { border-right: 1px solid var(--line); }
+      .ledger-cell:last-child { border-right: none; }
+    }
+    .ledger-cell:nth-last-child(-n+2) { border-bottom: none; }
+
+    .ledger-num {
+      font-family: var(--f-serif);
+      font-size: 44px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .ledger-lbl {
+      margin-top: 6px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+
+    /* COMMON SECTIONS */
+    section.sec {
+      padding: 68px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 900px) {
+      section.sec { padding: 96px 0; }
+    }
+
+    .sec-head {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 44px;
+    }
+
+    @media (min-width: 820px) {
+      .sec-head {
+        grid-template-columns: 1fr 0.9fr;
+        align-items: end;
+      }
+    }
+
+    h2.sec-title {
+      margin: 10px 0 0;
+      font-family: var(--f-serif);
+      font-weight: 400;
+      font-size: clamp(38px, 7.5vw, 56px);
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+    }
+
+    h2.sec-title em {
+      font-style: italic;
+      color: var(--oxblood);
+    }
+
+    .sec-intro {
+      margin: 0;
+      max-width: 460px;
+      font-size: 15px;
+      color: var(--ink-2);
+      line-height: 1.65;
+      justify-self: end;
+    }
+
+    /* Subtle editorial fade */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* 01: INSIDE THE SPACE — Magazine Essay Layout (Zero Dark Overlays!) */
+    .essay-feature {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 52px;
+    }
+
+    @media (min-width: 860px) {
+      .essay-feature {
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 48px;
+      }
+    }
+
+    .essay-photo {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #E2DDD2;
+    }
+
+    .essay-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.03) saturate(0.92);
+    }
+
+    .essay-copy h3 {
+      margin: 10px 0 14px;
+      font-family: var(--f-serif);
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+    }
+
+    .essay-copy p {
+      margin: 0 0 18px;
+      color: var(--ink-2);
+      font-size: 14.5px;
+      line-height: 1.7;
+    }
+
+    .facility-notes {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .facility-notes li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 13.5px;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .facility-notes li span:last-child {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    .photo-trio {
+      display: grid;
+      gap: 30px;
+    }
+
+    @media (min-width: 720px) {
+      .photo-trio {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    .story-card figure { margin: 0; }
+
+    .story-img {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #E2DDD2;
+    }
+
+    .story-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.02) saturate(0.93);
+      transition: transform 0.5s ease;
+    }
+
+    .story-card:hover .story-img img { transform: scale(1.03); }
+
+    .story-idx {
+      margin-top: 14px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .story-card h4 {
+      margin: 6px 0 6px;
+      font-family: var(--f-serif);
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 1.1;
+    }
+
+    .story-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-2);
+      line-height: 1.6;
+    }
+
+    /* 02: PRINTED GUEST PASS STUDIO (Clean Cotton-Paper Card!) */
+    .sec-stone { background: var(--paper-2); }
+
+    .pass-grid {
+      display: grid;
+      gap: 36px;
       align-items: start;
     }
 
     @media (min-width: 900px) {
-      .pass-studio { grid-template-columns: 1.02fr 0.98fr; gap: 30px; }
+      .pass-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 52px;
+      }
     }
 
-    .glass-panel {
-      border-radius: var(--radius);
-      background: var(--card);
-      border: 1px solid var(--line);
-      padding: 22px;
-    }
+    .form-field { margin-bottom: 24px; }
 
-    .field { margin-bottom: 18px; }
-    .field:last-child { margin-bottom: 0; }
-
-    .lbl {
+    .field-lbl {
       display: block;
-      font-family: var(--f-mono);
-      font-size: 10.5px;
-      font-weight: 700;
-      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 600;
       letter-spacing: 0.1em;
-      color: var(--ink-soft);
-      margin-bottom: 9px;
+      text-transform: uppercase;
+      color: var(--ink-2);
+      margin-bottom: 10px;
     }
 
-    .input-box {
+    .clean-input {
       width: 100%;
-      padding: 13px 15px;
-      border-radius: var(--radius-sm);
-      background: #0B0B0F;
-      border: 1px solid var(--line-hi);
-      color: var(--ink);
+      padding: 13px 14px;
       font-size: 15px;
-      font-weight: 500;
+      color: var(--ink);
+      background: var(--white);
+      border: 1px solid var(--line-dark);
+      border-radius: 2px;
       outline: none;
-      transition: border-color 0.18s, box-shadow 0.18s;
+      transition: border-color 0.15s;
     }
 
-    .input-box:focus {
-      border-color: var(--ember);
-      box-shadow: 0 0 0 3px rgba(255, 77, 28, 0.18);
-    }
+    .clean-input:focus { border-color: var(--ink); }
 
-    .pills {
+    .option-row {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
       gap: 8px;
     }
 
-    .pill-btn {
-      padding: 11px 12px;
-      border-radius: var(--radius-sm);
-      background: #0D0D12;
-      border: 1px solid var(--line);
-      color: var(--ink-soft);
+    .opt-btn {
+      padding: 12px 13px;
+      background: var(--white);
+      border: 1px solid var(--line-dark);
+      border-radius: 2px;
       text-align: left;
       cursor: pointer;
-      transition: all 0.16s ease;
+      color: var(--ink-2);
+      transition: all 0.15s ease;
     }
 
-    .pill-btn strong {
+    .opt-btn strong {
       display: block;
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       color: var(--ink);
     }
 
-    .pill-btn small {
+    .opt-btn small {
       display: block;
-      font-size: 11px;
-      color: var(--ink-dim);
+      font-size: 11.5px;
+      color: var(--muted);
       margin-top: 2px;
     }
 
-    .pill-btn.active {
-      border-color: var(--ember);
-      background: linear-gradient(135deg, rgba(255, 77, 28, 0.18), rgba(255, 77, 28, 0.05));
-      box-shadow: 0 0 0 1px rgba(255, 77, 28, 0.35);
+    .opt-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper);
     }
 
-    .pill-btn.active small { color: #FFB39B; }
+    .opt-btn.active strong { color: var(--white); }
+    .opt-btn.active small { color: #C9C5BC; }
 
-    .card-stage { perspective: 1000px; }
-
-    .vip-card {
+    /* Letterpress Printed Pass */
+    .paper-pass {
+      background: var(--white);
+      border: 1px solid #C5BEB0;
       position: relative;
-      border-radius: 18px;
-      padding: 24px;
-      background:
-        radial-gradient(circle at var(--mx, 80%) var(--my, 20%), rgba(255, 92, 42, 0.34), transparent 52%),
-        linear-gradient(145deg, #1B1B22 0%, #0C0C10 55%, #191313 100%);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      box-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.78), 0 0 40px -14px rgba(255, 77, 28, 0.38);
-      transform-style: preserve-3d;
-      transition: transform 0.14s ease-out;
-      overflow: hidden;
+      box-shadow: 0 18px 40px -28px rgba(22, 22, 20, 0.35);
     }
 
-    .vip-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(115deg, transparent 22%, rgba(255,255,255,0.09) 46%, rgba(255,150,110,0.12) 52%, transparent 74%);
-      pointer-events: none;
+    .pass-accent-rule {
+      height: 5px;
+      background: var(--oxblood);
     }
 
-    .vip-top {
+    .pass-head {
+      padding: 20px 26px 16px;
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: flex-start;
       gap: 12px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid rgba(255,255,255,0.12);
+      border-bottom: 1px solid var(--line);
     }
 
-    .vip-brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .vip-brand span {
-      font-family: var(--f-disp);
-      font-size: 25px;
-      letter-spacing: 0.08em;
-      line-height: 1;
-    }
-
-    .vip-chip {
-      padding: 5px 10px;
-      border-radius: 6px;
-      background: linear-gradient(135deg, #FF5D2D, #C92E06);
-      color: #FFF;
-      font-family: var(--f-mono);
-      font-size: 10px;
+    .pass-club {
+      font-size: 12.5px;
       font-weight: 700;
-      letter-spacing: 0.1em;
-    }
-
-    .vip-name-lbl {
-      margin-top: 20px;
-      font-family: var(--f-mono);
-      font-size: 10px;
       letter-spacing: 0.14em;
-      color: var(--ink-dim);
       text-transform: uppercase;
     }
 
-    .vip-name {
-      font-family: var(--f-disp);
-      font-size: clamp(36px, 8vw, 46px);
-      line-height: 1.02;
-      letter-spacing: 0.04em;
-      margin: 4px 0 18px;
+    .pass-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .pass-stamp {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--oxblood);
+      border: 1px solid var(--oxblood);
+      padding: 4px 8px;
+      white-space: nowrap;
+    }
+
+    .pass-body {
+      padding: 24px 26px;
+    }
+
+    .pass-holder-name {
+      margin: 4px 0 0;
+      font-family: var(--f-serif);
+      font-size: clamp(34px, 7vw, 44px);
+      line-height: 1.05;
+      color: var(--ink);
       word-break: break-word;
     }
 
-    .vip-meta {
+    .pass-tear {
+      border-top: 1px dashed var(--line-dark);
+      margin: 0 18px;
+    }
+
+    .pass-details {
+      padding: 20px 26px 24px;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      padding: 16px 0;
-      border-top: 1px dashed rgba(255,255,255,0.16);
-      border-bottom: 1px dashed rgba(255,255,255,0.16);
+      gap: 18px;
     }
 
-    .vip-meta div span {
+    .pass-details span {
       display: block;
-      font-family: var(--f-mono);
-      font-size: 9.5px;
-      color: var(--ink-dim);
-      letter-spacing: 0.1em;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
+      color: var(--muted);
     }
 
-    .vip-meta div strong {
+    .pass-details strong {
       display: block;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
+      color: var(--ink);
       margin-top: 3px;
     }
 
-    .vip-foot {
-      margin-top: 16px;
+    .pass-footer {
+      padding: 14px 26px;
+      background: #FAF8F4;
+      border-top: 1px solid var(--line);
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      align-items: center;
+      font-size: 11.5px;
+      color: var(--muted);
     }
 
-    .bars {
-      flex: 1;
-      height: 28px;
-      background: repeating-linear-gradient(
-        90deg,
-        rgba(246,245,240,0.85) 0 2px,
-        transparent 2px 5px,
-        rgba(246,245,240,0.85) 5px 6px,
-        transparent 6px 10px,
-        rgba(246,245,240,0.85) 10px 14px,
-        transparent 14px 17px
-      );
-      opacity: 0.72;
-    }
-
-    .vip-code {
-      font-family: var(--f-mono);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--gold);
-      letter-spacing: 0.08em;
-    }
-
-    .pass-actions {
+    .pass-btns {
+      margin-top: 16px;
       display: grid;
       gap: 10px;
-      margin-top: 16px;
     }
 
     @media (min-width: 520px) {
-      .pass-actions { grid-template-columns: 1.35fr 0.65fr; }
+      .pass-btns { grid-template-columns: 1.4fr 0.6fr; }
     }
 
-    .split-tabs {
+    /* 03: TRAINING PROGRAMS — Clean Ruled Editorial List */
+    .program-tabs {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .split-tab {
-      padding: 10px 18px;
-      border-radius: 999px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      color: var(--ink-soft);
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
-    .split-tab.active {
-      background: var(--ember);
-      border-color: var(--ember);
-      color: #FFF;
-      box-shadow: 0 8px 20px -6px rgba(255, 77, 28, 0.6);
-    }
-
-    .split-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    @media (min-width: 640px) { .split-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (min-width: 960px) { .split-grid { grid-template-columns: repeat(3, 1fr); } }
-
-    .day-card {
-      padding: 18px;
-      border-radius: var(--radius);
-      background: var(--card);
-      border: 1px solid var(--line);
-      transition: border-color 0.2s, transform 0.2s;
-    }
-
-    .day-card:hover {
-      border-color: rgba(255, 77, 28, 0.45);
-      transform: translateY(-2px);
-    }
-
-    .day-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
       margin-bottom: 8px;
     }
 
-    .day-badge {
-      font-family: var(--f-mono);
-      font-size: 10.5px;
-      font-weight: 700;
-      color: var(--ember-2);
-      letter-spacing: 0.1em;
+    .prog-tab {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 12px 0;
+      margin-bottom: -1px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      cursor: pointer;
+      transition: color 0.15s, border-color 0.15s;
     }
 
-    .day-dur {
-      font-family: var(--f-mono);
-      font-size: 10.5px;
-      color: var(--ink-dim);
+    .prog-tab:hover { color: var(--ink); }
+    .prog-tab.active {
+      color: var(--ink);
+      font-weight: 600;
+      border-bottom-color: var(--oxblood);
     }
 
-    .day-card h4 {
-      margin: 0 0 6px;
-      font-family: var(--f-disp);
-      font-size: 26px;
-      letter-spacing: 0.03em;
-      line-height: 1;
-    }
+    .ruled-list { width: 100%; }
 
-    .day-card p {
-      margin: 0;
-      font-size: 13px;
-      color: var(--ink-soft);
-    }
-
-    .lab-wrap {
+    .ruled-row {
       display: grid;
-      gap: 20px;
+      gap: 8px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
     }
 
-    @media (min-width: 880px) {
-      .lab-wrap { grid-template-columns: 1fr 1fr; }
+    @media (min-width: 768px) {
+      .ruled-row {
+        grid-template-columns: 90px 230px 1fr 78px;
+        gap: 24px;
+      }
     }
 
-    .slider-block { margin-bottom: 20px; }
+    .r-day {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--oxblood);
+    }
 
-    .slider-head {
+    .r-focus {
+      font-family: var(--f-serif);
+      font-size: 25px;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .r-desc {
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .r-time {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (min-width: 768px) {
+      .r-time { text-align: right; }
+    }
+
+    /* 04: CLEAN CLINICAL BODY CALCULATOR */
+    .calc-shell {
+      background: var(--white);
+      border: 1px solid var(--line);
+      display: grid;
+    }
+
+    @media (min-width: 860px) {
+      .calc-shell { grid-template-columns: 0.92fr 1.08fr; }
+    }
+
+    .calc-left {
+      padding: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 860px) {
+      .calc-left {
+        padding: 36px;
+        border-bottom: none;
+        border-right: 1px solid var(--line);
+      }
+    }
+
+    .calc-right { padding: 28px; }
+    @media (min-width: 860px) { .calc-right { padding: 36px; } }
+
+    .range-group { margin-bottom: 26px; }
+
+    .range-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       margin-bottom: 10px;
     }
 
-    .slider-val {
-      font-family: var(--f-disp);
-      font-size: 30px;
-      letter-spacing: 0.04em;
+    .range-readout {
+      font-family: var(--f-serif);
+      font-size: 32px;
       line-height: 1;
+      color: var(--ink);
     }
 
     input[type="range"] {
       -webkit-appearance: none;
       appearance: none;
       width: 100%;
-      height: 7px;
-      border-radius: 999px;
-      background: #23232D;
+      height: 2px;
+      background: var(--line-dark);
       outline: none;
+      cursor: pointer;
     }
 
     input[type="range"]::-webkit-slider-thumb {
       -webkit-appearance: none;
-      width: 22px;
-      height: 22px;
+      width: 16px;
+      height: 16px;
       border-radius: 50%;
-      background: var(--ember);
-      border: 3px solid #FFF;
-      box-shadow: 0 0 14px rgba(255, 77, 28, 0.7);
+      background: var(--ink);
+      border: 2px solid var(--white);
+      box-shadow: 0 0 0 1px var(--ink);
       cursor: pointer;
     }
 
-    .gauge-row {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
-    }
-
-    .gauge-box {
-      position: relative;
-      width: 150px;
-      height: 150px;
-      flex-shrink: 0;
-      margin: 0 auto;
-    }
-
-    @media (min-width: 500px) { .gauge-box { margin: 0; } }
-
-    .gauge-center {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-
-    .gauge-num {
-      font-family: var(--f-disp);
-      font-size: 42px;
-      line-height: 0.95;
-    }
-
-    .gauge-cat {
-      font-family: var(--f-mono);
-      font-size: 10px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-top: 2px;
-    }
-
-    .macro-stack {
-      flex: 1;
-      min-width: 190px;
+    .metrics-2x2 {
       display: grid;
-      gap: 12px;
+      grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+      margin-bottom: 26px;
     }
 
-    .macro-item-top {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12.5px;
-      font-weight: 600;
-      margin-bottom: 5px;
+    .m-cell {
+      padding: 18px 16px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
     }
 
-    .macro-item-top span:last-child {
-      font-family: var(--f-mono);
+    .m-val {
+      margin-top: 6px;
+      font-family: var(--f-serif);
+      font-size: clamp(32px, 6vw, 42px);
+      line-height: 1;
       color: var(--ink);
     }
 
-    .bar-bg {
-      height: 7px;
-      border-radius: 999px;
-      background: #23232D;
-      overflow: hidden;
+    .m-note {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--muted);
     }
 
-    .bar-fill {
-      height: 100%;
-      border-radius: 999px;
-      transition: width 0.25s ease;
-    }
-
-    .dual {
+    .scale-track {
+      position: relative;
+      height: 6px;
       display: grid;
-      gap: 22px;
+      grid-template-columns: 18.5fr 6.5fr 5fr 10fr;
+      background: var(--paper-2);
+      margin: 12px 0 6px;
+    }
+
+    .scale-track span:nth-child(1) { background: #C8D4DE; }
+    .scale-track span:nth-child(2) { background: #8CB098; }
+    .scale-track span:nth-child(3) { background: #D8B986; }
+    .scale-track span:nth-child(4) { background: #C67C74; }
+
+    .scale-pin {
+      position: absolute;
+      top: -5px;
+      width: 2px;
+      height: 16px;
+      background: var(--ink);
+      transform: translateX(-50%);
+      transition: left 0.2s ease;
+    }
+
+    .scale-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    /* 05: SCHEDULE & MEMBERSHIP LEDGER */
+    .split-ledger {
+      display: grid;
+      gap: 44px;
     }
 
     @media (min-width: 880px) {
-      .dual { grid-template-columns: 0.92fr 1.08fr; }
+      .split-ledger {
+        grid-template-columns: 0.92fr 1.08fr;
+        gap: 60px;
+      }
     }
 
-    .sched-list {
-      display: grid;
-      gap: 6px;
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
     }
 
-    .sched-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 14px;
-      border-radius: var(--radius-sm);
-      background: #0D0D12;
-      border: 1px solid var(--line);
-      font-size: 13px;
+    .hours-table td {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
     }
 
-    .sched-row.today {
-      border-color: var(--ember);
-      background: linear-gradient(90deg, rgba(255, 77, 28, 0.16), rgba(255, 77, 28, 0.03));
+    .hours-table td:last-child {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-2);
     }
 
-    .sched-row .d-name { font-weight: 700; }
-    .sched-row.today .d-name { color: var(--ember-2); }
-    .sched-row .d-time { font-family: var(--f-mono); font-size: 11.5px; color: var(--ink-soft); }
+    .hours-table tr.is-today td:first-child {
+      font-weight: 600;
+      color: var(--oxblood);
+    }
 
-    .plan-grid { display: grid; gap: 14px; }
+    .hours-table tr.is-today td:first-child::before {
+      content: "● ";
+      font-size: 9px;
+      vertical-align: middle;
+      margin-right: 4px;
+    }
 
-    .plan {
-      padding: 20px;
-      border-radius: var(--radius);
-      background: var(--card);
-      border: 1px solid var(--line);
+    .plan-rows {
+      border-top: 1px solid var(--line);
+    }
+
+    .plan-row {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
       display: flex;
       flex-direction: column;
       gap: 14px;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-
-    .plan:hover { transform: translateY(-2px); border-color: var(--line-hi); }
-
-    .plan.hot {
-      border-color: rgba(255, 77, 28, 0.65);
-      background: linear-gradient(155deg, rgba(255, 77, 28, 0.14), var(--card) 55%);
-      box-shadow: 0 18px 42px -18px rgba(255, 77, 28, 0.45);
     }
 
     @media (min-width: 560px) {
-      .plan { flex-direction: row; align-items: center; justify-content: space-between; }
+      .plan-row {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
     }
 
-    .plan h3 {
+    .plan-row h3 {
       margin: 4px 0 4px;
-      font-family: var(--f-disp);
-      font-size: 29px;
-      line-height: 1;
-      letter-spacing: 0.03em;
+      font-family: var(--f-serif);
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.08;
     }
 
-    .plan p { margin: 0; font-size: 13px; color: var(--ink-soft); }
-
-    .loc-grid { display: grid; gap: 18px; }
-    @media (min-width: 780px) { .loc-grid { grid-template-columns: 1.15fr 0.85fr; } }
-
-    .loc-card {
-      padding: 26px;
-      border-radius: var(--radius);
-      background: linear-gradient(160deg, #17171F, #101015);
-      border: 1px solid var(--line-hi);
+    .plan-row p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-2);
+      max-width: 380px;
     }
 
-    .loc-card h3 {
-      margin: 8px 0 6px;
-      font-family: var(--f-disp);
-      font-size: 34px;
-      line-height: 1;
-      letter-spacing: 0.03em;
+    .fee-note {
+      margin-top: 16px;
+      font-size: 12.5px;
+      color: var(--muted);
     }
 
-    .review-box {
-      padding: 26px;
-      border-radius: var(--radius);
-      background: var(--card);
-      border: 1px solid var(--line);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
+    /* FOOTER — Single Intentional Dark Charcoal Grounding Band */
+    .site-footer {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 64px 0 40px;
     }
 
-    .big-rating {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
+    @media (min-width: 900px) {
+      .site-footer { padding: 88px 0 44px; }
     }
 
-    .big-rating strong {
-      font-family: var(--f-disp);
-      font-size: 56px;
-      line-height: 0.9;
+    .footer-top {
+      display: grid;
+      gap: 36px;
+      padding-bottom: 52px;
+      border-bottom: 1px solid rgba(244, 241, 234, 0.14);
     }
 
-    .big-rating span { color: var(--gold); font-size: 20px; letter-spacing: 2px; }
+    @media (min-width: 820px) {
+      .footer-top {
+        grid-template-columns: 1.25fr 0.75fr;
+        align-items: end;
+      }
+    }
 
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 28px 0 40px;
-      font-family: var(--f-mono);
-      font-size: 11px;
-      color: var(--ink-dim);
+    .footer-cta-title {
+      margin: 12px 0 24px;
+      font-family: var(--f-serif);
+      font-weight: 400;
+      font-size: clamp(42px, 8.5vw, 68px);
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+    }
+
+    .footer-cta-title em {
+      font-style: italic;
+      color: #E3A8A1;
+    }
+
+    .footer-info p {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+      color: #CBC6BC;
+      line-height: 1.65;
+    }
+
+    .footer-info strong { color: var(--white); font-weight: 600; }
+
+    .footer-bottom {
+      padding-top: 24px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 12px;
+      font-size: 12px;
+      color: #969187;
     }
 
-    .dock {
+    /* FLAT MOBILE ACTION BAR */
+    .mobile-bar {
       position: fixed;
-      left: 12px;
-      right: 12px;
-      bottom: calc(12px + env(safe-area-inset-bottom));
+      left: 0;
+      right: 0;
+      bottom: 0;
       z-index: 55;
-      padding: 8px;
-      border-radius: 999px;
-      background: rgba(14, 14, 19, 0.92);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.72);
+      background: var(--white);
+      border-top: 1px solid var(--line-dark);
+      padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
       display: grid;
-      grid-template-columns: 1fr 1fr 1.55fr;
+      grid-template-columns: 1fr 1fr 1.5fr;
       gap: 8px;
     }
 
-    @media (min-width: 768px) { .dock { display: none; } }
+    @media (min-width: 768px) {
+      .mobile-bar { display: none; }
+    }
 
-    .dock .btn { padding: 11px 8px; font-size: 12px; }
+    .mobile-bar .btn {
+      padding: 11px 8px;
+      font-size: 12.5px;
+    }
   </style>
 </head>
 <body>
 
-  <div class="nav-shell">
-    <header class="nav-bar">
-      <a href="#" class="brand">
-        <span class="brand-shield" aria-hidden="true">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="2.4">
-            <path d="M12 2L4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4z"/>
-            <path d="M12 7v10M9 10h6"/>
+  <!-- CLEAN EDITORIAL HEADER -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#" class="brand" aria-label="Spartan Gym Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M8 1.5L2.5 4v4c0 3.3 2.3 5.5 5.5 6.5 3.2-1 5.5-3.2 5.5-6.5V4L8 1.5z"/>
           </svg>
         </span>
-        <span class="brand-word">SPARTAN GYM</span>
+        <span class="brand-stack">
+          <span class="brand-name">Spartan Gym</span>
+          <span class="brand-city">Ambey Nagar, Hazaribagh</span>
+        </span>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a href="#floor">Inside Floor</a>
-        <a href="#pass">VIP Pass</a>
-        <a href="#splits">Workout Splits</a>
-        <a href="#lab">BMI Lab</a>
-        <a href="#timings">Timings</a>
+        <a href="#space">The Space</a>
+        <a href="#pass">Trial Pass</a>
+        <a href="#programs">Programs</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#timings">Hours &amp; Plans</a>
       </nav>
 
-      <div class="nav-right">
-        <div class="live-chip" title="Live Hazaribagh IST shift status">
-          <span class="dot" id="liveDot"></span>
-          <span id="liveBadge">CHECKING...</span>
+      <div class="header-right">
+        <div class="live-note" aria-live="polite">
+          <span class="status-dot" id="liveDot"></span>
+          <span id="liveText">Checking hours</span>
         </div>
-      </div>
-    </header>
-  </div>
-
-  <section class="hero">
-    <div class="hero-media">
-      <img src="./assets/hero.jpg" alt="Spartan Gym dark strength floor" />
-    </div>
-    <div class="hero-scrim"></div>
-
-    <div class="wrap hero-grid">
-      <div>
-        <div class="rating-pill">
-          <span class="stars">★★★★★</span>
-          <span>4.9 Rated</span>
-          <span class="sep">•</span>
-          <span>350+ Hazaribagh Reviews</span>
-        </div>
-
-        <h1 class="hero-title">
-          FORGE REAL<br />
-          <span class="accent-line">STRENGTH.</span>
-        </h1>
-
-        <p class="hero-sub">
-          Ambey Nagar's premier unisex strength &amp; conditioning floor. Clean commercial iron, dedicated women's timings, and hands-on coaching built for results.
-        </p>
-
-        <div class="hero-cta">
-          <a href="#pass" class="btn btn-ember">
-            Claim Free Trial Pass →
-          </a>
-          <a href="#floor" class="btn btn-glass">
-            Explore The Floor
-          </a>
-        </div>
-      </div>
-
-      <aside class="hero-card">
-        <div class="hero-card-top">
-          <span class="badge-ember">● NEW YEAR 2027 BATCHES</span>
-          <span style="font-family:var(--f-mono);font-size:11px;color:var(--ink-soft);" id="shiftCountdown">LIVE IST</span>
-        </div>
-        <h2>LOCK YOUR JANUARY SLOT</h2>
-        <p>Morning, evening &amp; dedicated women's batches open near Ambey Nagar. Instant UPI / Google Pay desk registration.</p>
-        <div class="shift-mini">
-          <div class="shift-pill">
-            <span>Morning Floor</span>
-            <strong>5:30 – 11:00 AM</strong>
-          </div>
-          <div class="shift-pill">
-            <span>Evening Floor</span>
-            <strong>4:00 – 10:30 PM</strong>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>SPARTAN GYM HAZARIBAGH</span><span>✦</span>
-      <span>4.9★ GOOGLE RATED</span><span>✦</span>
-      <span>DEDICATED WOMEN'S TIMINGS</span><span>✦</span>
-      <span>MORNING 5:30 AM</span><span>✦</span>
-      <span>EVENING TILL 10:30 PM</span><span>✦</span>
-      <span>NEW YEAR 2027 INTAKE OPEN</span><span>✦</span>
-      <span>ONSITE · OUTDOOR · ONLINE</span><span>✦</span>
-      <span>SPARTAN GYM HAZARIBAGH</span><span>✦</span>
-      <span>4.9★ GOOGLE RATED</span><span>✦</span>
-      <span>DEDICATED WOMEN'S TIMINGS</span><span>✦</span>
-      <span>MORNING 5:30 AM</span><span>✦</span>
-      <span>EVENING TILL 10:30 PM</span><span>✦</span>
-      <span>NEW YEAR 2027 INTAKE OPEN</span><span>✦</span>
-      <span>ONSITE · OUTDOOR · ONLINE</span><span>✦</span>
-    </div>
-  </div>
-
-  <div class="stats-band">
-    <div class="wrap stats-grid">
-      <div class="stat-box reveal">
-        <div class="stat-val">4.9<em>★</em></div>
-        <div class="stat-lbl">Verified Google Rating</div>
-      </div>
-      <div class="stat-box reveal">
-        <div class="stat-val">350<em>+</em></div>
-        <div class="stat-lbl">Hazaribagh Member Reviews</div>
-      </div>
-      <div class="stat-box reveal">
-        <div class="stat-val">12<em>HRS</em></div>
-        <div class="stat-lbl">Split Daily Training Hours</div>
-      </div>
-      <div class="stat-box reveal">
-        <div class="stat-val">UNISEX</div>
-        <div class="stat-lbl">+ Separate Women's Batch</div>
+        <a href="#pass" class="btn btn-dark btn-sm">Book Trial</a>
       </div>
     </div>
-  </div>
+  </header>
 
-  <section class="sec" id="floor">
-    <div class="wrap">
-      <div class="sec-head reveal">
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">01 // TRAINING ENVIRONMENT</div>
-          <h2 class="sec-title">INSIDE THE FLOOR</h2>
-        </div>
-        <p class="sec-desc">Swipe across our core training zones — clean, organized, and built for focused daily sessions.</p>
-      </div>
-
-      <div class="gallery-rail reveal">
-        <article class="zone-card">
-          <img src="./assets/weights.jpg" alt="Strength and free weights training zone" loading="lazy" />
-          <span class="zone-tag">01 / IRON</span>
-          <h3>FREE WEIGHTS &amp; RACKS</h3>
-          <p>Commercial dumbbells, barbells, and progressive strength stations maintained clean every shift.</p>
-        </article>
-
-        <article class="zone-card">
-          <img src="./assets/cardio.jpg" alt="Cardio and fat loss conditioning floor" loading="lazy" />
-          <span class="zone-tag">02 / ENGINE</span>
-          <h3>CARDIO &amp; FAT LOSS</h3>
-          <p>High-output conditioning equipment to build stamina and burn stubborn calories faster.</p>
-        </article>
-
-        <article class="zone-card">
-          <img src="./assets/women.jpg" alt="Dedicated women's fitness timing slot" loading="lazy" />
-          <span class="zone-tag">03 / WOMEN'S SLOT</span>
-          <h3>SEPARATE WOMEN'S TIMINGS</h3>
-          <p>Comfortable, supportive dedicated timings for women members with full floor access.</p>
-        </article>
-
-        <article class="zone-card">
-          <img src="./assets/coaching.jpg" alt="Personal trainer form guidance" loading="lazy" />
-          <span class="zone-tag">04 / COACHING</span>
-          <h3>SUPPORTIVE GUIDANCE</h3>
-          <p>Real form correction, beginner onboarding, plus onsite, outdoor, and online training options.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="pass" style="background:linear-gradient(180deg, #0B0B0F, #08080A); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="eyebrow">02 // INSTANT ACCESS</div>
-          <h2 class="sec-title">GENERATE VIP TRIAL PASS</h2>
-        </div>
-        <p class="sec-desc">Customize your pass below. Save the high-res VIP card to your phone or send it straight to the gym desk on WhatsApp.</p>
-      </div>
-
-      <div class="pass-studio reveal">
-        <div class="glass-panel">
-          <div class="field">
-            <label class="lbl" for="memberName">Your Full Name</label>
-            <input id="memberName" class="input-box" type="text" placeholder="Enter your name" maxlength="34" autocomplete="name" />
+          <div class="hero-status-mobile">
+            <span class="status-dot" id="liveDotMob"></span>
+            <span id="liveTextMob">Checking hours</span>
           </div>
 
-          <div class="field">
-            <span class="lbl">Select Shift</span>
-            <div class="pills" data-group="batch">
-              <button type="button" class="pill-btn active" data-val="Morning (5:30 – 11:00 AM)">
-                <strong>Morning Shift</strong>
-                <small>5:30 AM – 11:00 AM</small>
-              </button>
-              <button type="button" class="pill-btn" data-val="Evening (4:00 – 10:30 PM)">
-                <strong>Evening Shift</strong>
-                <small>4:00 PM – 10:30 PM</small>
-              </button>
-              <button type="button" class="pill-btn" data-val="Dedicated Women's Batch">
-                <strong>Women's Batch</strong>
-                <small>Separate Timings</small>
-              </button>
-            </div>
-          </div>
-
-          <div class="field">
-            <span class="lbl">Primary Goal</span>
-            <div class="pills" data-group="goal">
-              <button type="button" class="pill-btn active" data-val="Fat Loss"><strong>Fat Loss</strong><small>Cut &amp; Conditioning</small></button>
-              <button type="button" class="pill-btn" data-val="Muscle Gain"><strong>Muscle Gain</strong><small>Hypertrophy &amp; Strength</small></button>
-              <button type="button" class="pill-btn" data-val="General Fitness"><strong>Fitness</strong><small>Stamina &amp; Mobility</small></button>
-              <button type="button" class="pill-btn" data-val="Personal Coaching"><strong>1-on-1 Coaching</strong><small>Onsite / Online</small></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="card-stage">
-          <div class="vip-card" id="vipCard">
-            <div class="vip-top">
-              <div class="vip-brand">
-                <span class="brand-shield" style="width:28px;height:28px;">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="2.4">
-                    <path d="M12 2L4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4z"/>
-                  </svg>
-                </span>
-                <span>SPARTAN GYM</span>
-              </div>
-              <span class="vip-chip">VIP GUEST PASS</span>
-            </div>
-
-            <div class="vip-name-lbl">Athlete Name</div>
-            <div class="vip-name" id="pName">GUEST ATHLETE</div>
-
-            <div class="vip-meta">
-              <div>
-                <span>Preferred Shift</span>
-                <strong id="pBatch">Morning (5:30 – 11:00 AM)</strong>
-              </div>
-              <div>
-                <span>Training Goal</span>
-                <strong id="pGoal">Fat Loss</strong>
-              </div>
-              <div>
-                <span>Location</span>
-                <strong>Ambey Nagar, Hazaribagh</strong>
-              </div>
-              <div>
-                <span>Desk Contact</span>
-                <strong>+91 82524 72008</strong>
-              </div>
-            </div>
-
-            <div class="vip-foot">
-              <div class="bars" aria-hidden="true"></div>
-              <div class="vip-code" id="pCode">SPT-27-4091</div>
-            </div>
-          </div>
-
-          <div class="pass-actions">
-            <a id="passWaBtn" class="btn btn-ember" href="#" target="_blank" rel="noopener">
-              Confirm on WhatsApp →
-            </a>
-            <button type="button" id="downloadPassBtn" class="btn btn-glass">
-              Save PNG ↓
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="splits">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="eyebrow">03 // STRUCTURED TRAINING</div>
-          <h2 class="sec-title">PICK YOUR 6-DAY SPLIT</h2>
-        </div>
-        <p class="sec-desc">Preview how structured weekly training looks on the Spartan floor before your first session.</p>
-      </div>
-
-      <div class="split-tabs reveal" id="splitTabs">
-        <button type="button" class="split-tab active" data-split="fatloss">Fat Loss &amp; Cut</button>
-        <button type="button" class="split-tab" data-split="muscle">Muscle &amp; Strength</button>
-        <button type="button" class="split-tab" data-split="beginner">Beginner Starter</button>
-        <button type="button" class="split-tab" data-split="women">Women's Toning</button>
-      </div>
-
-      <div class="split-grid reveal" id="splitGrid"></div>
-    </div>
-  </section>
-
-  <section class="sec" id="lab" style="background:linear-gradient(180deg, #0B0B0F, #08080A); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="eyebrow">04 // BODY TELEMETRY LAB</div>
-          <h2 class="sec-title">LIVE BMI &amp; MACRO GAUGE</h2>
-        </div>
-        <p class="sec-desc">Slide your height and weight to calculate BMI, daily protein, calories, and hydration in real time.</p>
-      </div>
-
-      <div class="lab-wrap reveal">
-        <div class="glass-panel">
-          <div class="slider-block">
-            <div class="slider-head">
-              <span class="lbl" style="margin:0;">Height</span>
-              <span class="slider-val" id="hOut">172 CM</span>
-            </div>
-            <input id="hSlider" type="range" min="140" max="205" value="172" />
-          </div>
-
-          <div class="slider-block">
-            <div class="slider-head">
-              <span class="lbl" style="margin:0;">Weight</span>
-              <span class="slider-val" id="wOut">68 KG</span>
-            </div>
-            <input id="wSlider" type="range" min="38" max="135" value="68" />
-          </div>
-
-          <div class="field" style="margin-top:22px;">
-            <span class="lbl">Nutrition Target</span>
-            <div class="pills" data-group="calcGoal">
-              <button type="button" class="pill-btn" data-val="cut"><strong>Fat Loss</strong><small>Calorie Deficit</small></button>
-              <button type="button" class="pill-btn active" data-val="recomp"><strong>Recomp</strong><small>Lean &amp; Strong</small></button>
-              <button type="button" class="pill-btn" data-val="bulk"><strong>Muscle Gain</strong><small>Clean Surplus</small></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="glass-panel">
-          <div class="gauge-row">
-            <div class="gauge-box">
-              <svg viewBox="0 0 140 140" width="150" height="150">
-                <circle cx="70" cy="70" r="56" fill="none" stroke="#22222C" stroke-width="11" />
-                <circle id="bmiArc" cx="70" cy="70" r="56" fill="none" stroke="#22C55E" stroke-width="11" stroke-linecap="round"
-                  stroke-dasharray="351.86" stroke-dashoffset="180" transform="rotate(-90 70 70)"
-                  style="transition: stroke-dashoffset 0.3s ease, stroke 0.3s ease;" />
-              </svg>
-              <div class="gauge-center">
-                <div class="gauge-num" id="bmiVal">23.0</div>
-                <div class="gauge-cat" id="bmiStatus" style="color:#22C55E;">OPTIMAL</div>
-              </div>
-            </div>
-
-            <div class="macro-stack">
-              <div>
-                <div class="macro-item-top"><span>Daily Protein</span><span id="mProt">122 g</span></div>
-                <div class="bar-bg"><div class="bar-fill" id="bProt" style="width:68%; background:#FF4D1C;"></div></div>
-              </div>
-              <div>
-                <div class="macro-item-top"><span>Daily Calories</span><span id="mCal">2,180 kcal</span></div>
-                <div class="bar-bg"><div class="bar-fill" id="bCal" style="width:62%; background:#F5B942;"></div></div>
-              </div>
-              <div>
-                <div class="macro-item-top"><span>Daily Hydration</span><span id="mWater">2.9 Liters</span></div>
-                <div class="bar-bg"><div class="bar-fill" id="bWater" style="width:74%; background:#38BDF8;"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <a id="labWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-glass" style="width:100%;">
-            Send My Numbers to Spartan Trainer →
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="timings">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="eyebrow">05 // HOURS &amp; MEMBERSHIPS</div>
-          <h2 class="sec-title">SHIFT HOURS &amp; PLANS</h2>
-        </div>
-        <p class="sec-desc">Split shifts prevent machine waiting. Shower, restroom &amp; Google Pay UPI available at the desk.</p>
-      </div>
-
-      <div class="dual reveal">
-        <div class="glass-panel">
-          <span class="lbl" style="color:var(--ember-2);">Weekly Floor Timings (IST)</span>
-          <div class="sched-list" id="schedList">
-            <div class="sched-row" data-day="1"><span class="d-name">Monday</span><span class="d-time">5:30–11 AM · 4–10:30 PM</span></div>
-            <div class="sched-row" data-day="2"><span class="d-name">Tuesday</span><span class="d-time">5:30–11 AM · 4–10:30 PM</span></div>
-            <div class="sched-row" data-day="3"><span class="d-name">Wednesday</span><span class="d-time">5:30–11 AM · 4–10:30 PM</span></div>
-            <div class="sched-row" data-day="4"><span class="d-name">Thursday</span><span class="d-time">5:30–11 AM · 4–10:30 PM</span></div>
-            <div class="sched-row" data-day="5"><span class="d-name">Friday</span><span class="d-time">5:30–11 AM · 4–10:30 PM</span></div>
-            <div class="sched-row" data-day="6"><span class="d-name">Saturday</span><span class="d-time">5:30–11 AM · 4–10:30 PM</span></div>
-            <div class="sched-row" data-day="0"><span class="d-name">Sunday</span><span class="d-time" style="color:var(--ink-dim);">CLOSED · RECOVERY DAY</span></div>
-          </div>
-        </div>
-
-        <div class="plan-grid">
-          <div class="plan">
-            <div>
-              <span class="eyebrow" style="font-size:10px;">FLEXIBLE PASS</span>
-              <h3>MONTHLY ACCESS</h3>
-              <p>Full strength + cardio floor access in your morning or evening slot.</p>
-            </div>
-            <a class="btn btn-glass btn-sm wa-plan" data-plan="Monthly membership fee" href="#" target="_blank" rel="noopener">Ask Fee →</a>
-          </div>
-
-          <div class="plan hot">
-            <div>
-              <span class="badge-ember">★ MOST POPULAR · JAN 2027</span>
-              <h3>QUARTERLY TRANSFORMATION</h3>
-              <p>90-day structured progression with trainer support &amp; best per-month value.</p>
-            </div>
-            <a class="btn btn-ember btn-sm wa-plan" data-plan="Quarterly & New Year 2027 membership offer" href="#" target="_blank" rel="noopener">Get Offer →</a>
-          </div>
-
-          <div class="plan">
-            <div>
-              <span class="eyebrow" style="font-size:10px;">DEDICATED SLOT</span>
-              <h3>WOMEN'S BATCH &amp; 1-ON-1</h3>
-              <p>Separate women's timings or personalized onsite/online coaching plans.</p>
-            </div>
-            <a class="btn btn-glass btn-sm wa-plan" data-plan="Women's batch timings and personal training" href="#" target="_blank" rel="noopener">Enquire →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="location" style="padding-top:16px;">
-    <div class="wrap">
-      <div class="loc-grid reveal">
-        <div class="loc-card">
-          <span class="eyebrow">06 // VISIT SPARTAN GYM</span>
-          <h3>NEAR AMBEY NAGAR, HAZARIBAGH</h3>
-          <p style="margin:0 0 20px;font-size:14px;color:var(--ink-soft);">
-            Near Ambey Nagar, Hazaribagh, Jharkhand 825301<br />
-            Reception &amp; WhatsApp: <strong style="color:var(--ink);">+91 82524 72008</strong> · Google Pay Accepted
+          <div class="kicker">Unisex Strength &amp; Conditioning · Hazaribagh</div>
+          <h1 class="hero-title">
+            Built for real<br />
+            <em>discipline.</em>
+          </h1>
+          <p class="hero-lead">
+            A calm, well-kept gym near Ambey Nagar designed for people who show up every day. Clean machines, free weights, practical coaching, and separate training timings for women.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;">
-            <a class="btn btn-ember btn-sm maps-link" href="#" target="_blank" rel="noopener">Open Google Maps →</a>
-            <a class="btn btn-glass btn-sm" href="tel:+918252472008">Call Desk</a>
+
+          <div class="hero-actions">
+            <a href="#pass" class="btn btn-dark">Book a free trial</a>
+            <a href="tel:+918252472008" class="link-arrow">Call 082524 72008 ↗</a>
+          </div>
+
+          <div class="hero-meta-note">
+            <span><strong>4.9 / 5</strong> from 350+ Google reviews</span>
+            <span><strong>Google Pay</strong> accepted at desk</span>
+            <span><strong>New Year 2027</strong> slots open</span>
           </div>
         </div>
 
-        <div class="review-box">
-          <div>
-            <div class="big-rating">
-              <strong>4.9</strong>
-              <span>★★★★★</span>
-            </div>
-            <p style="margin:10px 0 0;font-size:13.5px;color:var(--ink-soft);">
-              Trusted by <strong style="color:var(--ink);">350+ Hazaribagh members</strong> for spotless hygiene, modern equipment, and a welcoming training atmosphere.
-            </p>
+        <figure class="hero-figure">
+          <div class="hero-img-frame">
+            <img src="./assets/hero.jpg" alt="Inside Spartan Gym strength and equipment floor" />
           </div>
-          <a class="btn btn-glass btn-sm maps-link" href="#" target="_blank" rel="noopener">Read Reviews on Google ↗</a>
+          <figcaption class="fig-caption">
+            <span>Ambey Nagar, Hazaribagh — main training floor</span>
+            <span class="tabular">Mon–Sat · Split shifts</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- QUIET METADATA LEDGER -->
+    <div class="ledger">
+      <div class="wrap ledger-grid">
+        <div class="ledger-cell">
+          <div class="ledger-num tabular">4.9</div>
+          <div class="ledger-lbl">Average rating on Google</div>
+        </div>
+        <div class="ledger-cell">
+          <div class="ledger-num tabular">350+</div>
+          <div class="ledger-lbl">Verified local reviews</div>
+        </div>
+        <div class="ledger-cell">
+          <div class="ledger-num tabular">5:30 AM</div>
+          <div class="ledger-lbl">Morning shift opens Mon–Sat</div>
+        </div>
+        <div class="ledger-cell">
+          <div class="ledger-num">Separate</div>
+          <div class="ledger-lbl">Dedicated women's timings</div>
         </div>
       </div>
     </div>
-  </section>
 
-  <footer class="wrap">
-    <span>© 2027 SPARTAN GYM · AMBEY NAGAR, HAZARIBAGH</span>
-    <span>UNISEX STRENGTH &amp; CONDITIONING</span>
+    <!-- 01: INSIDE THE SPACE (Magazine Photo Essay) -->
+    <section class="sec" id="space">
+      <div class="wrap">
+        <div class="sec-head fade-in">
+          <div>
+            <div class="kicker accent">01 — The Space</div>
+            <h2 class="sec-title">Clean iron, proper space,<br /><em>zero unnecessary noise.</em></h2>
+          </div>
+          <p class="sec-intro">
+            Most gyms rush you with loud music and cramped racks. Members keep recommending Spartan Gym for straightforward equipment upkeep, cleanliness, and trainers who actually watch your form.
+          </p>
+        </div>
+
+        <div class="essay-feature fade-in">
+          <div class="essay-photo">
+            <img src="./assets/weights.jpg" alt="Strength training weights and floor setup" loading="lazy" />
+          </div>
+          <div class="essay-copy">
+            <div class="kicker">Main Strength Floor</div>
+            <h3>Built around steady progressive training</h3>
+            <p>
+              Whether you are starting from zero or rebuilding your strength routine for 2027, the floor covers free weights, racks, machines, and open movement space — run in split morning and evening shifts to keep waiting low.
+            </p>
+            <ul class="facility-notes">
+              <li><span>Training format</span><span>Onsite · Outdoor · Online</span></li>
+              <li><span>Facilities</span><span>Shower &amp; restroom</span></li>
+              <li><span>Women's access</span><span>Separate timings available</span></li>
+              <li><span>Desk payments</span><span>Google Pay &amp; UPI</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="photo-trio fade-in">
+          <article class="story-card">
+            <figure>
+              <div class="story-img">
+                <img src="./assets/cardio.jpg" alt="Cardio and conditioning area" loading="lazy" />
+              </div>
+              <figcaption>
+                <div class="story-idx">01 / Conditioning</div>
+                <h4>Cardio &amp; fat loss</h4>
+                <p>Dedicated cardio floor for stamina work, incline walking, and steady calorie expenditure.</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="story-card">
+            <figure>
+              <div class="story-img">
+                <img src="./assets/women.jpg" alt="Women's training session" loading="lazy" />
+              </div>
+              <figcaption>
+                <div class="story-idx">02 / Comfort</div>
+                <h4>Separate women's batch</h4>
+                <p>Unisex club with reserved timings so women members can train comfortably with full equipment access.</p>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="story-card">
+            <figure>
+              <div class="story-img">
+                <img src="./assets/coaching.jpg" alt="Trainer guiding proper exercise form" loading="lazy" />
+              </div>
+              <figcaption>
+                <div class="story-idx">03 / Guidance</div>
+                <h4>Practical coaching</h4>
+                <p>Form corrections, beginner onboarding, and flexible personal training on-floor or online.</p>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02: PRINTED DESK TRIAL PASS -->
+    <section class="sec sec-stone" id="pass">
+      <div class="wrap">
+        <div class="sec-head fade-in">
+          <div>
+            <div class="kicker accent">02 — Trial Pass</div>
+            <h2 class="sec-title">Walk in with a <em>printed pass.</em></h2>
+          </div>
+          <p class="sec-intro">
+            Pick your shift and goal below. Your guest pass updates live — download it as an image or confirm your walk-in directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="pass-grid fade-in">
+          <div>
+            <div class="form-field">
+              <label class="field-lbl" for="memberName">Your name</label>
+              <input id="memberName" class="clean-input" type="text" placeholder="Enter your full name" maxlength="36" autocomplete="name" />
+            </div>
+
+            <div class="form-field">
+              <span class="field-lbl">Preferred batch</span>
+              <div class="option-row" data-group="batch">
+                <button type="button" class="opt-btn active" data-val="Morning (5:30–11:00 AM)">
+                  <strong>Morning</strong>
+                  <small>5:30–11:00 AM</small>
+                </button>
+                <button type="button" class="opt-btn" data-val="Evening (4:00–10:30 PM)">
+                  <strong>Evening</strong>
+                  <small>4:00–10:30 PM</small>
+                </button>
+                <button type="button" class="opt-btn" data-val="Women's dedicated batch">
+                  <strong>Women's batch</strong>
+                  <small>Separate hours</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <span class="field-lbl">Main focus</span>
+              <div class="option-row" data-group="goal">
+                <button type="button" class="opt-btn active" data-val="Fat loss & conditioning">
+                  <strong>Fat loss</strong>
+                  <small>Conditioning</small>
+                </button>
+                <button type="button" class="opt-btn" data-val="Muscle & strength">
+                  <strong>Muscle gain</strong>
+                  <small>Strength work</small>
+                </button>
+                <button type="button" class="opt-btn" data-val="General fitness">
+                  <strong>Fitness</strong>
+                  <small>Daily stamina</small>
+                </button>
+                <button type="button" class="opt-btn" data-val="Personal coaching">
+                  <strong>1-on-1</strong>
+                  <small>Guided plan</small>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="paper-pass">
+              <div class="pass-accent-rule"></div>
+              <div class="pass-head">
+                <div>
+                  <div class="pass-club">Spartan Gym</div>
+                  <div class="pass-sub">Near Ambey Nagar, Hazaribagh</div>
+                </div>
+                <span class="pass-stamp">Guest Trial</span>
+              </div>
+
+              <div class="pass-body">
+                <div class="kicker">Issued to</div>
+                <div class="pass-holder-name" id="pName">Your Name</div>
+              </div>
+
+              <div class="pass-tear"></div>
+
+              <div class="pass-details">
+                <div>
+                  <span>Shift</span>
+                  <strong id="pBatch">Morning (5:30–11:00 AM)</strong>
+                </div>
+                <div>
+                  <span>Focus</span>
+                  <strong id="pGoal">Fat loss &amp; conditioning</strong>
+                </div>
+                <div>
+                  <span>Desk contact</span>
+                  <strong class="tabular">+91 82524 72008</strong>
+                </div>
+                <div>
+                  <span>Pass no.</span>
+                  <strong class="tabular" id="pCode">SPT-27-418</strong>
+                </div>
+              </div>
+
+              <div class="pass-footer">
+                <span>Present at reception for trial entry</span>
+                <span>JH 825301</span>
+              </div>
+            </div>
+
+            <div class="pass-btns">
+              <a id="passWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-dark">Confirm on WhatsApp →</a>
+              <button type="button" id="savePassBtn" class="btn btn-outline">Save PNG</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03: TRAINING PROGRAMS — Ruled Editorial Timetable -->
+    <section class="sec" id="programs">
+      <div class="wrap">
+        <div class="sec-head fade-in">
+          <div>
+            <div class="kicker accent">03 — Weekly Structure</div>
+            <h2 class="sec-title">Sample six-day <em>training plans.</em></h2>
+          </div>
+          <p class="sec-intro">
+            Switch between goals below to see a balanced Monday-to-Saturday layout. Exact exercises and loads are adjusted at the floor based on your experience.
+          </p>
+        </div>
+
+        <div class="fade-in">
+          <div class="program-tabs" id="progTabs" role="tablist">
+            <button type="button" class="prog-tab active" data-key="fatloss" role="tab">Fat loss</button>
+            <button type="button" class="prog-tab" data-key="muscle" role="tab">Strength &amp; muscle</button>
+            <button type="button" class="prog-tab" data-key="beginner" role="tab">Beginner starter</button>
+            <button type="button" class="prog-tab" data-key="women" role="tab">Women's toning</button>
+          </div>
+          <div class="ruled-list" id="progList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04: BODY METRICS CALCULATOR (Clean Daylight Form) -->
+    <section class="sec sec-stone" id="calculator">
+      <div class="wrap">
+        <div class="sec-head fade-in">
+          <div>
+            <div class="kicker accent">04 — Baseline Check</div>
+            <h2 class="sec-title">Estimate your daily <em>targets.</em></h2>
+          </div>
+          <p class="sec-intro">
+            Quick starting estimates for BMI, daily protein, calories, and water intake before your first week.
+          </p>
+        </div>
+
+        <div class="calc-shell fade-in">
+          <div class="calc-left">
+            <div class="range-group">
+              <div class="range-head">
+                <span class="field-lbl" style="margin:0;">Height</span>
+                <span class="range-readout tabular" id="hReadout">172 cm</span>
+              </div>
+              <input id="hInput" type="range" min="140" max="205" value="172" />
+            </div>
+
+            <div class="range-group">
+              <div class="range-head">
+                <span class="field-lbl" style="margin:0;">Weight</span>
+                <span class="range-readout tabular" id="wReadout">68 kg</span>
+              </div>
+              <input id="wInput" type="range" min="38" max="135" value="68" />
+            </div>
+
+            <div class="form-field" style="margin-bottom:0;">
+              <span class="field-lbl">Goal</span>
+              <div class="option-row" data-group="goalCalc">
+                <button type="button" class="opt-btn" data-val="cut"><strong>Fat loss</strong><small>Mild deficit</small></button>
+                <button type="button" class="opt-btn active" data-val="recomp"><strong>Maintain</strong><small>Recomp</small></button>
+                <button type="button" class="opt-btn" data-val="bulk"><strong>Gain</strong><small>Lean surplus</small></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-right">
+            <div class="metrics-2x2">
+              <div class="m-cell">
+                <div class="kicker">BMI</div>
+                <div class="m-val tabular" id="bmiOut">23.0</div>
+                <div class="m-note" id="bmiNote">Healthy range</div>
+              </div>
+              <div class="m-cell">
+                <div class="kicker">Protein</div>
+                <div class="m-val tabular" id="protOut">119 g</div>
+                <div class="m-note">Estimated daily target</div>
+              </div>
+              <div class="m-cell">
+                <div class="kicker">Calories</div>
+                <div class="m-val tabular" id="calOut">2,180</div>
+                <div class="m-note" id="calNote">kcal / day baseline</div>
+              </div>
+              <div class="m-cell">
+                <div class="kicker">Water</div>
+                <div class="m-val tabular" id="waterOut">2.9 L</div>
+                <div class="m-note">Suggested daily intake</div>
+              </div>
+            </div>
+
+            <div class="scale-track" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+              <div class="scale-pin" id="bmiPin" style="left: 44%;"></div>
+            </div>
+            <div class="scale-ticks tabular">
+              <span>Under</span><span>18.5</span><span>25</span><span>30+</span>
+            </div>
+
+            <a id="calcWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-outline" style="width:100%;">
+              Share numbers with trainer on WhatsApp →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05: HOURS & MEMBERSHIPS -->
+    <section class="sec" id="timings" style="border-bottom:none;">
+      <div class="wrap split-ledger fade-in">
+        <div>
+          <div class="kicker accent">05 — Floor Hours</div>
+          <h2 class="sec-title" style="font-size:clamp(34px,6vw,44px);margin-bottom:24px;">Weekly <em>schedule.</em></h2>
+          <table class="hours-table" id="hoursTable">
+            <tbody>
+              <tr data-day="1"><td>Monday</td><td>5:30–11:00 AM · 4:00–10:30 PM</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td>5:30–11:00 AM · 4:00–10:30 PM</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td>5:30–11:00 AM · 4:00–10:30 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td>5:30–11:00 AM · 4:00–10:30 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td>5:30–11:00 AM · 4:00–10:30 PM</td></tr>
+              <tr data-day="6"><td>Saturday</td><td>5:30–11:00 AM · 4:00–10:30 PM</td></tr>
+              <tr data-day="0"><td>Sunday</td><td>Closed (rest &amp; maintenance)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <div class="kicker accent">Membership Options</div>
+          <h2 class="sec-title" style="font-size:clamp(34px,6vw,44px);margin-bottom:24px;">Choose your <em>plan.</em></h2>
+
+          <div class="plan-rows">
+            <div class="plan-row">
+              <div>
+                <div class="kicker">Standard</div>
+                <h3>Monthly floor access</h3>
+                <p>Full equipment access across your preferred morning or evening shift.</p>
+              </div>
+              <a class="link-arrow wa-plan" data-plan="monthly membership fee" href="#" target="_blank" rel="noopener">Ask fee ↗</a>
+            </div>
+
+            <div class="plan-row">
+              <div>
+                <div class="kicker accent">Jan 2027 · Best value</div>
+                <h3>Quarterly membership</h3>
+                <p>Three-month commitment with trainer check-ins and lower effective monthly fee.</p>
+              </div>
+              <a class="btn btn-dark btn-sm wa-plan" data-plan="quarterly & New Year 2027 membership offer" href="#" target="_blank" rel="noopener">Get offer</a>
+            </div>
+
+            <div class="plan-row">
+              <div>
+                <div class="kicker">Dedicated</div>
+                <h3>Women's batch &amp; coaching</h3>
+                <p>Separate women's timing hours or 1-on-1 personal training (onsite or online).</p>
+              </div>
+              <a class="link-arrow wa-plan" data-plan="women's batch timings and personal training fee" href="#" target="_blank" rel="noopener">Enquire ↗</a>
+            </div>
+          </div>
+
+          <p class="fee-note">
+            Current monthly, quarterly, and New Year offer rates are confirmed directly at the Ambey Nagar desk or on WhatsApp. Google Pay accepted.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GROUNDING DARK FOOTER -->
+  <footer class="site-footer" id="location">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="kicker" style="color:#A6A096;">Visit Spartan Gym</div>
+          <div class="footer-cta-title">Come see the floor<br /><em>in person.</em></div>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;">
+            <a href="#pass" class="btn btn-light">Book free trial</a>
+            <a href="#" target="_blank" rel="noopener" class="btn btn-outline maps-link" style="color:var(--paper);border-color:rgba(244,241,234,0.32);">Open Google Maps ↗</a>
+          </div>
+        </div>
+
+        <div class="footer-info">
+          <p>
+            <strong>Address</strong><br />
+            Near Ambey Nagar, Hazaribagh<br />
+            Jharkhand 825301
+          </p>
+          <p>
+            <strong>Phone &amp; WhatsApp</strong><br />
+            <a href="tel:+918252472008" class="tabular" style="border-bottom:1px solid rgba(255,255,255,0.3);">+91 82524 72008</a>
+          </p>
+          <p>
+            <strong>Rating</strong><br />
+            4.9 / 5 across 350+ Google reviews · <a href="#" target="_blank" rel="noopener" class="maps-link" style="text-decoration:underline;">View reviews</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2027 Spartan Gym, Hazaribagh</span>
+        <span>Unisex strength &amp; conditioning · Open Mon–Sat</span>
+      </div>
+    </div>
   </footer>
 
-  <div class="dock" role="navigation" aria-label="Quick Actions">
-    <a href="tel:+918252472008" class="btn btn-glass">Call</a>
-    <a href="#" target="_blank" rel="noopener" class="btn btn-glass maps-link">Maps</a>
-    <a href="#pass" class="btn btn-ember">Free Trial Pass</a>
+  <!-- FLAT MOBILE ACTION BAR -->
+  <div class="mobile-bar" role="navigation" aria-label="Quick contact">
+    <a href="tel:+918252472008" class="btn btn-outline">Call</a>
+    <a href="#" target="_blank" rel="noopener" class="btn btn-outline maps-link">Maps</a>
+    <a href="#pass" class="btn btn-dark">Free Trial</a>
   </div>
 
   <script>
     (function () {
-      const P = ['ht', 'tps:', '//'].join('');
-      const WA = P + ['wa', 'me'].join('.') + '/918252472008?text=';
-      const MAPS = P + ['www', 'google', 'com'].join('.') + '/maps/search/?api=1&query=Spartan+Gym+Ambey+Nagar+Hazaribagh';
+      var P = ['ht', 'tps:', '//'].join('');
+      var WA = P + ['wa', 'me'].join('.') + '/918252472008?text=';
+      var MAPS = P + ['www', 'google', 'com'].join('.') + '/maps/search/?api=1&query=Spartan+Gym+Ambey+Nagar+Hazaribagh';
 
-      document.querySelectorAll('.maps-link').forEach(a => a.href = MAPS);
-      document.querySelectorAll('.wa-plan').forEach(a => {
-        a.href = WA + encodeURIComponent('Hi Spartan Gym! Please share ' + (a.dataset.plan || 'membership details') + '.');
+      document.querySelectorAll('.maps-link').forEach(function (el) { el.href = MAPS; });
+      document.querySelectorAll('.wa-plan').forEach(function (el) {
+        el.href = WA + encodeURIComponent('Hi Spartan Gym, please share your ' + (el.dataset.plan || 'membership details') + '.');
       });
 
+      // Live IST operating status
       function getIST() {
-        const now = new Date();
-        const fmt = new Intl.DateTimeFormat('en-US', {
+        var now = new Date();
+        var fmt = new Intl.DateTimeFormat('en-US', {
           timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
         });
-        const p = Object.fromEntries(fmt.formatToParts(now).map(x => [x.type, x.value]));
-        const dMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
-        return { day: dMap[p.weekday] ?? now.getDay(), mins: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10) };
+        var map = {};
+        fmt.formatToParts(now).forEach(function (x) { map[x.type] = x.value; });
+        var dMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        return { day: dMap[map.weekday] != null ? dMap[map.weekday] : now.getDay(), mins: (parseInt(map.hour, 10) % 24) * 60 + parseInt(map.minute, 10) };
       }
 
-      function fmtDiff(m) {
-        const h = Math.floor(m / 60), r = m % 60;
-        return h > 0 ? `${h}h ${r}m` : `${r}m`;
-      }
+      function updateStatus() {
+        var s = getIST();
+        var text = 'Opens Mon 5:30 AM';
+        var isOpen = false;
+        if (s.day === 0) {
+          text = 'Closed Sunday · Opens Mon 5:30 AM';
+        } else if (s.mins >= 330 && s.mins < 660) {
+          isOpen = true; text = 'Open now · until 11:00 AM';
+        } else if (s.mins >= 660 && s.mins < 960) {
+          text = 'Opens at 4:00 PM today';
+        } else if (s.mins >= 960 && s.mins < 1350) {
+          isOpen = true; text = 'Open now · until 10:30 PM';
+        } else if (s.mins < 330) {
+          text = 'Opens today at 5:30 AM';
+        } else {
+          text = s.day === 6 ? 'Closed · Opens Mon 5:30 AM' : 'Closed · Opens tomorrow 5:30 AM';
+        }
 
-      function tickStatus() {
-        const { day, mins } = getIST();
-        const dot = document.getElementById('liveDot');
-        const badge = document.getElementById('liveBadge');
-        const cd = document.getElementById('shiftCountdown');
-
-        document.querySelectorAll('#schedList .sched-row').forEach(r => {
-          r.classList.toggle('today', Number(r.dataset.day) === day);
+        ['liveDot', 'liveDotMob'].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.classList.toggle('closed', !isOpen);
+        });
+        ['liveText', 'liveTextMob'].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.textContent = text;
         });
 
-        const M1 = 330, M2 = 660, E1 = 960, E2 = 1350;
-        if (day === 0) {
-          dot.classList.add('closed');
-          badge.textContent = 'SUN CLOSED';
-          cd.textContent = 'OPENS MON 5:30 AM';
-        } else if (mins >= M1 && mins < M2) {
-          dot.classList.remove('closed');
-          badge.textContent = 'OPEN · MORNING';
-          cd.textContent = `CLOSES IN ${fmtDiff(M2 - mins)}`;
-        } else if (mins >= M2 && mins < E1) {
-          dot.classList.add('closed');
-          badge.textContent = 'BREAK · 4 PM NEXT';
-          cd.textContent = `EVENING IN ${fmtDiff(E1 - mins)}`;
-        } else if (mins >= E1 && mins < E2) {
-          dot.classList.remove('closed');
-          badge.textContent = 'OPEN · EVENING';
-          cd.textContent = `CLOSES IN ${fmtDiff(E2 - mins)}`;
-        } else {
-          dot.classList.add('closed');
-          badge.textContent = 'OPENS 5:30 AM';
-          cd.textContent = day === 6 && mins >= E2 ? 'NEXT: MON 5:30 AM' : 'NEXT: 5:30 AM';
-        }
+        document.querySelectorAll('#hoursTable tr').forEach(function (tr) {
+          tr.classList.toggle('is-today', Number(tr.dataset.day) === s.day);
+        });
       }
-      tickStatus();
-      setInterval(tickStatus, 30000);
+      updateStatus();
+      setInterval(updateStatus, 30000);
 
-      const pass = {
+      // Printed Desk Pass
+      var pass = {
         name: '',
-        batch: 'Morning (5:30 – 11:00 AM)',
-        goal: 'Fat Loss',
-        code: 'SPT-27-' + Math.floor(1000 + Math.random() * 9000)
+        batch: 'Morning (5:30–11:00 AM)',
+        goal: 'Fat loss & conditioning',
+        code: 'SPT-27-' + Math.floor(100 + Math.random() * 900)
       };
 
-      const pName = document.getElementById('pName');
-      const pBatch = document.getElementById('pBatch');
-      const pGoal = document.getElementById('pGoal');
-      const pCode = document.getElementById('pCode');
-      const passWaBtn = document.getElementById('passWaBtn');
-      pCode.textContent = pass.code;
+      document.getElementById('pCode').textContent = pass.code;
 
       function syncPass() {
-        const clean = pass.name.trim() || 'GUEST ATHLETE';
-        pName.textContent = clean.toUpperCase();
-        pBatch.textContent = pass.batch;
-        pGoal.textContent = pass.goal;
-        const msg =
-          `Hi Spartan Gym! I created a VIP Free Trial Pass on your website:\n\n` +
-          `• Pass ID: ${pass.code}\n` +
-          `• Name: ${pass.name.trim() || '(At desk)'}\n` +
-          `• Shift: ${pass.batch}\n` +
-          `• Goal: ${pass.goal}\n\n` +
-          `Please confirm my walk-in trial slot.`;
-        passWaBtn.href = WA + encodeURIComponent(msg);
+        document.getElementById('pName').textContent = pass.name.trim() || 'Your Name';
+        document.getElementById('pBatch').textContent = pass.batch;
+        document.getElementById('pGoal').textContent = pass.goal;
+        var msg =
+          'Hi Spartan Gym, I would like to book a free trial session:\n\n' +
+          'Pass No.: ' + pass.code + '\n' +
+          'Name: ' + (pass.name.trim() || '(Will share at desk)') + '\n' +
+          'Preferred shift: ' + pass.batch + '\n' +
+          'Goal: ' + pass.goal;
+        document.getElementById('passWaBtn').href = WA + encodeURIComponent(msg);
       }
       syncPass();
 
-      document.getElementById('memberName').addEventListener('input', e => {
+      document.getElementById('memberName').addEventListener('input', function (e) {
         pass.name = e.target.value;
         syncPass();
       });
 
-      const vipCard = document.getElementById('vipCard');
-      vipCard.addEventListener('pointermove', e => {
-        const r = vipCard.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width;
-        const y = (e.clientY - r.top) / r.height;
-        vipCard.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
-        vipCard.style.setProperty('--my', (y * 100).toFixed(1) + '%');
-        vipCard.style.transform = `rotateX(${((0.5 - y) * 10).toFixed(2)}deg) rotateY(${((x - 0.5) * 12).toFixed(2)}deg)`;
-      });
-      vipCard.addEventListener('pointerleave', () => {
-        vipCard.style.transform = 'rotateX(0deg) rotateY(0deg)';
-      });
-
-      document.getElementById('downloadPassBtn').addEventListener('click', () => {
-        const c = document.createElement('canvas');
+      document.getElementById('savePassBtn').addEventListener('click', function () {
+        var c = document.createElement('canvas');
         c.width = 1080; c.height = 640;
-        const g = c.getContext('2d');
-        const bg = g.createLinearGradient(0, 0, 1080, 640);
-        bg.addColorStop(0, '#1B1B22'); bg.addColorStop(0.55, '#0B0B0F'); bg.addColorStop(1, '#24120E');
-        g.fillStyle = bg; g.fillRect(0, 0, 1080, 640);
+        var g = c.getContext('2d');
+        g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, 1080, 640);
+        g.fillStyle = '#9E2A22'; g.fillRect(0, 0, 1080, 14);
+        g.strokeStyle = '#C5BEB0'; g.lineWidth = 3; g.strokeRect(24, 34, 1032, 582);
 
-        const glow = g.createRadialGradient(880, 120, 20, 880, 120, 460);
-        glow.addColorStop(0, 'rgba(255,77,28,0.42)'); glow.addColorStop(1, 'rgba(255,77,28,0)');
-        g.fillStyle = glow; g.fillRect(0, 0, 1080, 640);
+        g.fillStyle = '#161614'; g.font = 'bold 28px sans-serif';
+        g.fillText('SPARTAN GYM', 72, 108);
+        g.fillStyle = '#7C7870'; g.font = '20px sans-serif';
+        g.fillText('Near Ambey Nagar, Hazaribagh', 72, 138);
 
-        g.fillStyle = '#FF4D1C'; g.fillRect(0, 0, 1080, 14);
-        g.strokeStyle = 'rgba(255,255,255,0.18)'; g.lineWidth = 3; g.strokeRect(28, 34, 1024, 578);
+        g.strokeStyle = '#9E2A22'; g.lineWidth = 2; g.strokeRect(834, 80, 174, 46);
+        g.fillStyle = '#9E2A22'; g.font = 'bold 18px sans-serif';
+        g.fillText('GUEST TRIAL', 862, 110);
 
-        g.fillStyle = '#F6F5F0'; g.font = 'bold 48px sans-serif';
-        g.fillText('SPARTAN GYM · HAZARIBAGH', 64, 114);
+        g.strokeStyle = '#DCD6CA'; g.lineWidth = 2;
+        g.beginPath(); g.moveTo(72, 174); g.lineTo(1008, 174); g.stroke();
 
-        g.fillStyle = '#FF4D1C'; g.fillRect(790, 74, 224, 46);
-        g.fillStyle = '#FFFFFF'; g.font = 'bold 21px monospace';
-        g.fillText('VIP GUEST PASS', 816, 104);
+        g.fillStyle = '#7C7870'; g.font = '600 17px sans-serif';
+        g.fillText('ISSUED TO', 72, 226);
+        g.fillStyle = '#161614'; g.font = 'italic 68px Georgia, serif';
+        g.fillText((pass.name.trim() || 'Guest Member').slice(0, 22), 72, 304);
 
-        g.fillStyle = '#8A8A9A'; g.font = 'bold 19px monospace';
-        g.fillText('ATHLETE NAME', 64, 198);
-        g.fillStyle = '#FFFFFF'; g.font = 'bold 64px sans-serif';
-        g.fillText((pass.name.trim() || 'GUEST ATHLETE').toUpperCase().slice(0, 22), 64, 270);
+        g.setLineDash([8, 8]); g.strokeStyle = '#C5BEB0';
+        g.beginPath(); g.moveTo(56, 354); g.lineTo(1024, 354); g.stroke();
+        g.setLineDash([]);
 
-        g.strokeStyle = 'rgba(255,255,255,0.16)'; g.beginPath(); g.moveTo(64, 315); g.lineTo(1016, 315); g.stroke();
-
-        const cols = [
-          ['PREFERRED SHIFT', pass.batch, 64, 370],
-          ['PRIMARY GOAL', pass.goal, 560, 370],
-          ['LOCATION', 'Near Ambey Nagar, Hazaribagh', 64, 470],
-          ['PASS ID & DESK', `${pass.code}  ·  082524 72008`, 560, 470]
+        var items = [
+          ['SHIFT', pass.batch, 72, 412],
+          ['FOCUS', pass.goal, 560, 412],
+          ['DESK CONTACT', '+91 82524 72008', 72, 502],
+          ['PASS NUMBER', pass.code, 560, 502]
         ];
-        cols.forEach(([k, v, x, y]) => {
-          g.fillStyle = '#8A8A9A'; g.font = 'bold 17px monospace'; g.fillText(k, x, y);
-          g.fillStyle = '#F6F5F0'; g.font = 'bold 28px sans-serif'; g.fillText(v, x, y + 38);
+        items.forEach(function (it) {
+          g.fillStyle = '#7C7870'; g.font = '600 16px sans-serif'; g.fillText(it[0], it[2], it[3]);
+          g.fillStyle = '#161614'; g.font = '600 26px sans-serif'; g.fillText(it[1], it[2], it[3] + 34);
         });
 
-        g.fillStyle = '#F5B942'; g.font = 'bold 20px monospace';
-        g.fillText('SHOW THIS PASS AT RECEPTION FOR YOUR FREE TRIAL SESSION', 64, 575);
+        g.fillStyle = '#FAF8F4'; g.fillRect(26, 564, 1028, 50);
+        g.fillStyle = '#7C7870'; g.font = '18px sans-serif';
+        g.fillText('Show this pass at reception for your trial session  ·  Hazaribagh, JH 825301', 72, 596);
 
-        const link = document.createElement('a');
-        link.download = `Spartan_Gym_VIP_Pass_${pass.code}.png`;
-        link.href = c.toDataURL('image/png');
-        link.click();
+        var a = document.createElement('a');
+        a.download = 'Spartan_Gym_Trial_Pass_' + pass.code + '.png';
+        a.href = c.toDataURL('image/png');
+        a.click();
       });
 
-      const SPLITS = {
+      // Ruled 6-Day Programs
+      var PROGRAMS = {
         fatloss: [
-          ['MON', '55 MIN', 'Upper Body Metabolic', 'Incline dumbbell press, lat pulldown, shoulder press + 12 min incline walk.'],
-          ['TUE', '50 MIN', 'Lower Body & Core', 'Goblet squats, Romanian deadlifts, walking lunges + weighted plank circuit.'],
-          ['WED', '45 MIN', 'HIIT Conditioning', 'Treadmill intervals, battle-style conditioning, mountain climbers & core burn.'],
-          ['THU', '55 MIN', 'Push & Posture', 'Chest flyes, seated cable rows, lateral raises & tricep pushdowns.'],
-          ['FRI', '55 MIN', 'Legs & Glute Power', 'Leg press, hamstring curls, calf raises + steady-state fat-burn cardio.'],
-          ['SAT', '45 MIN', 'Full-Body Finisher', 'Compound supersets + 15 min mobility & recovery stretch before Sunday rest.']
+          ['Monday', 'Upper metabolic', 'Incline dumbbell press, lat pulldown, shoulder press, and 12-min incline walk.', '55 min'],
+          ['Tuesday', 'Lower & core', 'Goblet squats, Romanian deadlifts, lunges, and plank holds.', '50 min'],
+          ['Wednesday', 'Conditioning', 'Brisk treadmill intervals, cycling, and core stability circuit.', '45 min'],
+          ['Thursday', 'Push & posture', 'Chest flyes, seated cable rows, lateral raises, and tricep pushdowns.', '55 min'],
+          ['Friday', 'Legs & stamina', 'Leg press, hamstring curls, calf raises, and steady cardio.', '55 min'],
+          ['Saturday', 'Full body & stretch', 'Balanced compound supersets followed by guided mobility recovery.', '45 min']
         ],
         muscle: [
-          ['MON', '65 MIN', 'Chest & Triceps', 'Barbell bench press, incline dumbbell press, cable flyes & overhead extensions.'],
-          ['TUE', '65 MIN', 'Back & Biceps', 'Weighted pulldowns, barbell rows, face pulls, hammer curls & EZ-bar curls.'],
-          ['WED', '60 MIN', 'Legs — Quad Focus', 'Barbell squats, hack/leg press, leg extensions, standing calves & abs.'],
-          ['THU', '60 MIN', 'Shoulders & Traps', 'Overhead press, lateral raises, rear-delt flyes & heavy dumbbell shrugs.'],
-          ['FRI', '60 MIN', 'Posterior & Arms', 'Romanian deadlifts, seated rows, close-grip press & bicep supersets.'],
-          ['SAT', '50 MIN', 'Weak-Point & Core', 'Upper chest/arm pump work, weighted crunches & progressive overload log.']
+          ['Monday', 'Chest & triceps', 'Barbell bench press, incline dumbbell press, cable flyes, overhead extensions.', '65 min'],
+          ['Tuesday', 'Back & biceps', 'Weighted pulldowns, barbell rows, face pulls, hammer curls, barbell curls.', '65 min'],
+          ['Wednesday', 'Legs — quads', 'Back squats, leg press, leg extensions, standing calves, and abs.', '60 min'],
+          ['Thursday', 'Shoulders & traps', 'Overhead press, lateral raises, rear-delt flyes, dumbbell shrugs.', '60 min'],
+          ['Friday', 'Posterior & arms', 'Romanian deadlifts, seated rows, close-grip press, arm supersets.', '60 min'],
+          ['Saturday', 'Accessory & core', 'Focused volume work, weighted core training, and weekly log review.', '50 min']
         ],
         beginner: [
-          ['MON', '45 MIN', 'Full Body A', 'Machine chest press, lat pulldown, leg press & basic plank form coaching.'],
-          ['TUE', '35 MIN', 'Cardio & Mobility', 'Brisk treadmill walk, cycling & joint warm-up to build stamina safely.'],
-          ['WED', '45 MIN', 'Full Body B', 'Dumbbell shoulder press, seated cable row, bodyweight squats & curls.'],
-          ['THU', '35 MIN', 'Core & Recovery', 'Dead bugs, bird-dog, light cycling & posture flexibility routine.'],
-          ['FRI', '45 MIN', 'Full Body C', 'Incline push work, assisted rows, lunges & light tricep/bicep finishers.'],
-          ['SAT', '40 MIN', 'Technique Check', 'Trainer form review, light conditioning & tracking week-1 progress.']
+          ['Monday', 'Full body A', 'Machine chest press, lat pulldown, leg press, and basic plank form.', '45 min'],
+          ['Tuesday', 'Cardio & mobility', 'Easy treadmill walk, stationary bike, and joint warm-up routine.', '35 min'],
+          ['Wednesday', 'Full body B', 'Dumbbell shoulder press, seated row, bodyweight squats, and light curls.', '45 min'],
+          ['Thursday', 'Core & recovery', 'Posture drills, gentle cycling, and flexibility stretches.', '35 min'],
+          ['Friday', 'Full body C', 'Incline push work, assisted rows, lunges, and light arm work.', '45 min'],
+          ['Saturday', 'Form check', 'Trainer review of lifting technique and planning week two.', '40 min']
         ],
         women: [
-          ['MON', '50 MIN', 'Glutes & Lower Tone', 'Hip thrusts, goblet squats, step-ups & abduction machine + core.'],
-          ['TUE', '45 MIN', 'Upper Tone & Posture', 'Light dumbbell press, seated rows, shoulder sculpting & tricep toning.'],
-          ['WED', '45 MIN', 'Cardio & Waist Core', 'Incline treadmill intervals, bicycle crunches, planks & hip mobility.'],
-          ['THU', '50 MIN', 'Full-Body Sculpt', 'Kettlebell/dumbbell deadlifts, lunges, push-ups & lat pulldowns.'],
-          ['FRI', '50 MIN', 'Legs & Conditioning', 'Romanian deadlifts, leg press, glute kickbacks & 10 min brisk cardio.'],
-          ['SAT', '40 MIN', 'Stretch & Active Flow', 'Full-body flexibility, core stability & guided recovery session.']
+          ['Monday', 'Lower body tone', 'Hip thrusts, goblet squats, step-ups, abduction work, and core.', '50 min'],
+          ['Tuesday', 'Upper & posture', 'Light dumbbell press, seated rows, shoulder sculpting, triceps.', '45 min'],
+          ['Wednesday', 'Cardio & core', 'Incline treadmill intervals, bicycle crunches, planks, hip mobility.', '45 min'],
+          ['Thursday', 'Full-body sculpt', 'Dumbbell deadlifts, lunges, push-ups, and lat pulldowns.', '50 min'],
+          ['Friday', 'Legs & stamina', 'Romanian deadlifts, leg press, glute kickbacks, steady cardio.', '50 min'],
+          ['Saturday', 'Active mobility', 'Guided stretching, core stability, and recovery conditioning.', '40 min']
         ]
       };
 
-      const splitGrid = document.getElementById('splitGrid');
-      function renderSplit(key) {
-        splitGrid.innerHTML = SPLITS[key].map(([d, t, title, desc]) => `
-          <article class="day-card">
-            <div class="day-head"><span class="day-badge">${d}</span><span class="day-dur">${t}</span></div>
-            <h4>${title}</h4>
-            <p>${desc}</p>
-          </article>
-        `).join('');
+      function renderProgram(key) {
+        document.getElementById('progList').innerHTML = PROGRAMS[key].map(function (r) {
+          return '<div class="ruled-row">' +
+            '<span class="r-day">' + r[0] + '</span>' +
+            '<span class="r-focus">' + r[1] + '</span>' +
+            '<span class="r-desc">' + r[2] + '</span>' +
+            '<span class="r-time">' + r[3] + '</span>' +
+            '</div>';
+        }).join('');
       }
-      renderSplit('fatloss');
+      renderProgram('fatloss');
 
-      document.querySelectorAll('#splitTabs .split-tab').forEach(btn => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('#splitTabs .split-tab').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('#progTabs .prog-tab').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#progTabs .prog-tab').forEach(function (b) { b.classList.remove('active'); });
           btn.classList.add('active');
-          renderSplit(btn.dataset.split);
+          renderProgram(btn.dataset.key);
         });
       });
 
-      const lab = { h: 172, w: 68, goal: 'recomp' };
-      const hSlider = document.getElementById('hSlider');
-      const wSlider = document.getElementById('wSlider');
-      const bmiArc = document.getElementById('bmiArc');
-      const CIRC = 2 * Math.PI * 56;
+      // Baseline Body Calculator
+      var calc = { h: 172, w: 68, goal: 'recomp' };
 
-      function syncLab() {
-        const bmi = lab.w / Math.pow(lab.h / 100, 2);
-        document.getElementById('hOut').textContent = `${lab.h} CM`;
-        document.getElementById('wOut').textContent = `${lab.w} KG`;
-        document.getElementById('bmiVal').textContent = bmi.toFixed(1);
+      function syncCalc() {
+        var bmi = calc.w / Math.pow(calc.h / 100, 2);
+        document.getElementById('hReadout').textContent = calc.h + ' cm';
+        document.getElementById('wReadout').textContent = calc.w + ' kg';
+        document.getElementById('bmiOut').textContent = bmi.toFixed(1);
 
-        let cat = 'OPTIMAL', col = '#22C55E';
-        if (bmi < 18.5) { cat = 'UNDERWEIGHT'; col = '#38BDF8'; }
-        else if (bmi >= 25 && bmi < 30) { cat = 'OVERWEIGHT'; col = '#F59E0B'; }
-        else if (bmi >= 30) { cat = 'HIGH BMI'; col = '#FF4D1C'; }
+        var note = 'Healthy range';
+        if (bmi < 18.5) note = 'Underweight range';
+        else if (bmi >= 25 && bmi < 30) note = 'Above standard range';
+        else if (bmi >= 30) note = 'High BMI range';
+        document.getElementById('bmiNote').textContent = note;
 
-        const st = document.getElementById('bmiStatus');
-        st.textContent = cat; st.style.color = col;
-        bmiArc.style.stroke = col;
-        const frac = Math.max(0.12, Math.min(0.96, (bmi - 12) / 26));
-        bmiArc.style.strokeDashoffset = (CIRC * (1 - frac)).toFixed(1);
+        var pin = Math.max(2, Math.min(98, ((bmi - 12) / 28) * 100));
+        document.getElementById('bmiPin').style.left = pin + '%';
 
-        const mult = lab.goal === 'cut' ? 1.85 : lab.goal === 'bulk' ? 1.95 : 1.75;
-        const prot = Math.round(lab.w * mult);
-        const baseCal = Math.round((10 * lab.w + 6.25 * lab.h - 115) * 1.45);
-        const cal = lab.goal === 'cut' ? Math.max(1450, baseCal - 380) : lab.goal === 'bulk' ? baseCal + 320 : baseCal;
-        const water = Math.max(2.2, lab.w * 0.042).toFixed(1);
+        var mult = calc.goal === 'cut' ? 1.8 : calc.goal === 'bulk' ? 1.9 : 1.75;
+        var prot = Math.round(calc.w * mult);
+        var base = Math.round((10 * calc.w + 6.25 * calc.h - 115) * 1.45);
+        var cal = calc.goal === 'cut' ? Math.max(1450, base - 360) : calc.goal === 'bulk' ? base + 300 : base;
+        var calLabel = calc.goal === 'cut' ? 'kcal / day (deficit)' : calc.goal === 'bulk' ? 'kcal / day (surplus)' : 'kcal / day (baseline)';
+        var water = Math.max(2.2, calc.w * 0.042).toFixed(1);
 
-        document.getElementById('mProt').textContent = `${prot} g / day`;
-        document.getElementById('mCal').textContent = `${cal.toLocaleString('en-IN')} kcal`;
-        document.getElementById('mWater').textContent = `${water} Liters`;
-        document.getElementById('bProt').style.width = Math.min(100, (prot / 210) * 100) + '%';
-        document.getElementById('bCal').style.width = Math.min(100, (cal / 3400) * 100) + '%';
-        document.getElementById('bWater').style.width = Math.min(100, (water / 5) * 100) + '%';
+        document.getElementById('protOut').textContent = prot + ' g';
+        document.getElementById('calOut').textContent = cal.toLocaleString('en-IN');
+        document.getElementById('calNote').textContent = calLabel;
+        document.getElementById('waterOut').textContent = water + ' L';
 
-        const gTxt = lab.goal === 'cut' ? 'Fat Loss' : lab.goal === 'bulk' ? 'Muscle Gain' : 'Body Recomposition';
-        document.getElementById('labWaBtn').href = WA + encodeURIComponent(
-          `Hi Spartan Gym! Checked my metrics on your site:\n• Height/Weight: ${lab.h}cm / ${lab.w}kg (BMI ${bmi.toFixed(1)})\n• Goal: ${gTxt} (${prot}g protein, ${cal} kcal/day)\n\nI want to join and get started.`
+        var gText = calc.goal === 'cut' ? 'Fat loss' : calc.goal === 'bulk' ? 'Muscle gain' : 'Recomposition';
+        document.getElementById('calcWaBtn').href = WA + encodeURIComponent(
+          'Hi Spartan Gym, checked my baseline numbers:\n' +
+          'Height/Weight: ' + calc.h + ' cm / ' + calc.w + ' kg (BMI ' + bmi.toFixed(1) + ')\n' +
+          'Goal: ' + gText + ' (~' + prot + 'g protein, ' + cal + ' kcal/day)'
         );
       }
 
-      hSlider.addEventListener('input', e => { lab.h = Number(e.target.value); syncLab(); });
-      wSlider.addEventListener('input', e => { lab.w = Number(e.target.value); syncLab(); });
+      document.getElementById('hInput').addEventListener('input', function (e) { calc.h = Number(e.target.value); syncCalc(); });
+      document.getElementById('wInput').addEventListener('input', function (e) { calc.w = Number(e.target.value); syncCalc(); });
 
-      document.querySelectorAll('.pills').forEach(group => {
-        const key = group.dataset.group;
-        group.querySelectorAll('.pill-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            group.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.option-row').forEach(function (grp) {
+        var key = grp.dataset.group;
+        grp.querySelectorAll('.opt-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            grp.querySelectorAll('.opt-btn').forEach(function (b) { b.classList.remove('active'); });
             btn.classList.add('active');
-            if (key === 'calcGoal') { lab.goal = btn.dataset.val; syncLab(); }
+            if (key === 'goalCalc') { calc.goal = btn.dataset.val; syncCalc(); }
             else { pass[key] = btn.dataset.val; syncPass(); }
           });
         });
       });
-      syncLab();
+      syncCalc();
 
-      const io = new IntersectionObserver(entries => {
-        entries.forEach(en => {
-          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      // Gentle editorial scroll fade
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
         });
-      }, { threshold: 0.12 });
-      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.fade-in').forEach(function (el) { io.observe(el); });
     })();
   </script>
 </body>
