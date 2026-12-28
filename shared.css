@@ -152,3 +152,26 @@ h2.sec-h2 em { font-style: italic; color: var(--accent); }
 .pending-photo-tag { font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
 .pending-photo-title { font-family: var(--f-serif); font-size: 28px; line-height: 1.08; color: var(--ink); margin: 0; }
 .pending-photo-meta { font-size: 12.5px; color: var(--ink-2); margin: 0; }
+
+/* Mobile menu horizontal breathing room */
+.menu-overlay .wrap {
+  padding-left: 26px;
+  padding-right: 26px;
+}
+.menu-top-inner {
+  width: 100%;
+  gap: 16px;
+}
+.menu-nav-list a {
+  gap: 20px;
+  padding: 16px 6px;
+}
+.menu-body {
+  padding: 40px 0 56px;
+}
+@media (min-width: 768px) {
+  .menu-overlay .wrap {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
