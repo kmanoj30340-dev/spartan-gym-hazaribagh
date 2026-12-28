@@ -44,8 +44,10 @@
 
     html {
       scroll-behavior: smooth;
-      background: var(--obsidian);
+      background: var(--bg);
       color: var(--ink);
+      overflow-x: clip;
+      max-width: 100%;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
@@ -57,7 +59,20 @@
       line-height: 1.6;
       background: var(--bg);
       color: var(--ink);
-      overflow-x: hidden;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    main, section, footer {
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    .ethos-grid > *, .pass-grid > *, .calc-grid > *, .ledger-two > *,
+    .faq-wrap > *, .footer-grid > *, .prog-head > *, .menu-body > *,
+    .wrap, .spaces-track {
+      min-width: 0;
     }
 
     body.lock-scroll { overflow: hidden; }
@@ -1339,9 +1354,10 @@
     }
 
     .hours-tbl td {
-      padding: 14px 0;
+      padding: 13px 0;
       border-bottom: 1px solid var(--line);
-      font-size: 14px;
+      font-size: 13.5px;
+      word-break: break-word;
     }
 
     .hours-tbl td:last-child {
@@ -1591,7 +1607,8 @@
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
-      white-space: nowrap;
+      max-width: calc(100vw - 32px);
+      text-align: center;
       box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
     }
     .toast.show { opacity: 1; transform: translate(-50%, 0); }
