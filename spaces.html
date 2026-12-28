@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#121211" />
+  <title>Spaces — Spartan Gym Hazaribagh</title>
+  <meta name="description" content="Training zones at Spartan Gym, Ambey Nagar." />
+  <script>
+    (function () {
+      var p = ['ht', 'tps:', '//'].join('');
+      var h = ['fonts', 'googleapis', 'com'].join('.');
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = p + h + '/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap';
+      document.head.appendChild(l);
+    })();
+  </script>
+  <link rel="stylesheet" href="./shared.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 1.5L2.5 4v4c0 3.3 2.3 5.5 5.5 6.5 3.2-1 5.5-3.2 5.5-6.5V4L8 1.5z"/></svg></span>
+        <span><span class="brand-title">Spartan</span><span class="brand-sub">Hazaribagh</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./spaces.html" class="active-nav">Spaces</a>
+        <a href="./programs.html">Programs</a>
+        <a href="./trial.html">Trial</a>
+        <a href="./timings.html">Hours & Plans</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="header-cta open-visit-btn">Book Visit</button>
+        <button type="button" class="menu-trigger" id="menuOpenBtn" aria-expanded="false"><span>Menu</span><span class="burger" aria-hidden="true"><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay" role="dialog" aria-modal="true" aria-label="Navigation">
+    <div class="menu-top"><div class="wrap menu-top-inner"><span class="brand-title" style="letter-spacing:0.2em;">SPARTAN GYM</span><button type="button" class="close-btn" id="menuCloseBtn"><span>Close</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div></div>
+    <div class="wrap menu-body">
+      <ul class="menu-nav-list">
+        <li><a href="./index.html"><span class="m-label">Home</span><span class="m-idx">01</span></a></li>
+        <li><a href="./spaces.html"><span class="m-label">Training Spaces</span><span class="m-idx">02</span></a></li>
+        <li><a href="./programs.html"><span class="m-label">Sample Programs</span><span class="m-idx">03</span></a></li>
+        <li><a href="./trial.html"><span class="m-label">Trial &amp; Check</span><span class="m-idx">04</span></a></li>
+        <li><a href="./timings.html"><span class="m-label">Hours, Plans &amp; FAQ</span><span class="m-idx">05</span></a></li>
+      </ul>
+      <div class="menu-aside">
+        <div><span>Live Status</span><p class="live-indicator"><span class="dot status-dot"></span><span class="status-text">Checking...</span></p></div>
+        <div><span>Address</span><p>Near Ambey Nagar, Hazaribagh<br />Jharkhand 825301</p></div>
+        <div><span>Desk &amp; WhatsApp</span><p><a href="tel:+918252472008" class="num">+91 82524 72008</a></p></div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button type="button" class="btn btn-light btn-sm open-visit-btn">Book Visit</button>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-outline-inv btn-sm maps-link">Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="visit-drawer" id="visitDrawer" role="dialog" aria-modal="true" aria-label="Book Visit">
+    <div class="drawer-head"><span class="eyebrow red">Walk-In Desk</span><button type="button" class="close-btn" id="drawerCloseBtn" style="color:var(--ink);"><span>Close</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="drawer-body">
+      <h3>Confirm a <em>floor visit.</em></h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-2);">Check current shift availability and women's batch timings before walking in.</p>
+      <div class="field" style="margin-bottom:0;"><label class="field-lbl" for="qName">Your Name</label><input id="qName" class="text-input" type="text" placeholder="Full name" maxlength="36" /></div>
+      <div class="field" style="margin-bottom:0;"><span class="field-lbl">Preferred Shift</span><div class="choice-grid" data-group="qShift"><button type="button" class="choice-btn active" data-val="Morning (5:30–11:00 AM)"><strong>Morning</strong><small>5:30–11 AM</small></button><button type="button" class="choice-btn" data-val="Evening (4:00–10:30 PM)"><strong>Evening</strong><small>4–10:30 PM</small></button><button type="button" class="choice-btn" data-val="Women's dedicated slot"><strong>Women's</strong><small>Confirm slot</small></button></div></div>
+      <a id="drawerWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-dark" style="width:100%;">Message Desk on WhatsApp →</a>
+    </div>
+  </aside>
+  <main>
+    <div class="page-top"><div class="wrap"><div class="eyebrow red">02 — Spaces</div><h1>Inside the <em>floor.</em></h1><p>Actual training zones configured around strength, conditioning, and separate timing requests.</p></div></div>
+    <section class="sec sec-white">
+      <div class="wrap" style="display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
+        <article><img src="./assets/hero.jpg" alt="Main floor" style="aspect-ratio:4/3;object-fit:cover;" /><div class="eyebrow" style="margin-top:12px;">Strength</div><h2 style="margin:6px 0;font-family:var(--f-serif);font-weight:400;font-size:30px;">Main floor</h2><p style="margin:0;color:var(--ink-2);">Commercial racks, cable stations, and open spacing across split shifts.</p></article>
+        <article><img src="./assets/weights.jpg" alt="Free weights" style="aspect-ratio:4/3;object-fit:cover;" /><div class="eyebrow" style="margin-top:12px;">Free Weights</div><h2 style="margin:6px 0;font-family:var(--f-serif);font-weight:400;font-size:30px;">Dumbbells &amp; racks</h2><p style="margin:0;color:var(--ink-2);">Progressive strength stations maintained between morning and evening batches.</p></article>
+        <article><img src="./assets/cardio.jpg" alt="Cardio floor" style="aspect-ratio:4/3;object-fit:cover;" /><div class="eyebrow" style="margin-top:12px;">Conditioning</div><h2 style="margin:6px 0;font-family:var(--f-serif);font-weight:400;font-size:30px;">Cardio line</h2><p style="margin:0;color:var(--ink-2);">Steady-state and interval equipment for stamina work.</p></article>
+        <article><img src="./assets/women.jpg" alt="Women's timings" style="aspect-ratio:4/3;object-fit:cover;" /><div class="eyebrow" style="margin-top:12px;">Dedicated</div><h2 style="margin:6px 0;font-family:var(--f-serif);font-weight:400;font-size:30px;">Women's slot</h2><p style="margin:0;color:var(--ink-2);">Separate timings available on request with desk confirmation.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="eyebrow inv">Ambey Nagar · Hazaribagh</div>
+          <div class="footer-title">See the floor<br /><em>before you join.</em></div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="./trial.html" class="btn btn-light">Request trial slip</a>
+            <a href="#" target="_blank" rel="noopener" class="btn btn-outline-inv maps-link">Google Maps ↗</a>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <p><strong>Location</strong><br />Near Ambey Nagar, Hazaribagh, JH 825301</p>
+          <p><strong>Desk</strong><br /><a href="tel:+918252472008" class="num">+91 82524 72008</a> · Google Pay / UPI / Cash</p>
+          <p><strong>Proof</strong><br />4.9 / 5 across 350+ Google reviews</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2027 Spartan Gym, Hazaribagh</span><span>Mon–Sat · 5:30–11 AM &amp; 4–10:30 PM</span></div>
+    </div>
+  </footer>
+  <div class="mobile-bar" id="mobileBar">
+    <a href="tel:+918252472008" class="btn btn-outline">Call</a>
+    <a href="#" target="_blank" rel="noopener" class="btn btn-outline maps-link">Maps</a>
+    <button type="button" class="btn btn-dark open-visit-btn">Book Visit</button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./shared.js"></script>
+</body>
+</html>
