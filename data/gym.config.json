@@ -1,12 +1,13 @@
 {
   "name": "Spartan Gym",
   "area": "Ambey Nagar",
+  "landmark": "28CJ+GR, near Ambey Nagar, Pelawal",
   "city": "Hazaribagh",
   "state": "Jharkhand",
   "pin": "825301",
   "phoneDisplay": "+91 82524 72008",
   "phoneTel": "+918252472008",
-  "rating": { "value": "4.9", "reviewsLabel": "350+ Google reviews" },
+  "rating": { "value": "4.9", "reviewsLabel": "324+ Google reviews (verify live count)" },
   "shifts": {
     "morning": "5:30–11:00 AM",
     "evening": "4:00–10:30 PM",
@@ -14,12 +15,15 @@
     "closedDay": "Sunday"
   },
   "verified": {
-    "womensHoursNote": "Dedicated separate timings available on request",
+    "womensHoursNote": "Separate timings available on request",
     "paymentMethods": ["Google Pay", "UPI", "Cash"],
-    "shower": false,
-    "restroom": false,
-    "outdoorCoaching": false,
-    "onlineCoaching": false
+    "heroPhoto": true,
+    "mainFloorPhoto": true,
+    "weightsPhoto": false,
+    "cardioPhoto": false,
+    "womensPhoto": false,
+    "amenitiesPhoto": false,
+    "customLogo": false
   },
   "plans": [
     { "id": "monthly", "tag": "Standard", "title": "Monthly access", "summary": "Full floor entry for one preferred shift.", "cta": "Ask fee", "featured": false },
