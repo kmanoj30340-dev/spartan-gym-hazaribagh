@@ -1,40 +1,12 @@
 {
   "name": "Spartan Gym",
-  "area": "Ambey Nagar",
-  "landmark": "28CJ+GR, near Ambey Nagar, Pelawal",
-  "city": "Hazaribagh",
-  "state": "Jharkhand",
-  "pin": "825301",
-  "phoneDisplay": "+91 82524 72008",
-  "phoneTel": "+918252472008",
-  "rating": { "value": "4.9", "reviewsLabel": "324+ Google reviews (verify live count)" },
-  "shifts": {
-    "morning": "5:30–11:00 AM",
-    "evening": "4:00–10:30 PM",
-    "days": "Monday–Saturday",
-    "closedDay": "Sunday"
+  "location": "Ambey Nagar / Pelawal, Hazaribagh, Jharkhand",
+  "timings": {
+    "morning": "5:30 AM – 11:00 AM",
+    "evening": "4:00 PM – 10:30 PM"
   },
-  "verified": {
-    "womensHoursNote": "Separate timings available on request",
-    "paymentMethods": ["Google Pay", "UPI", "Cash"],
-    "heroPhoto": true,
-    "mainFloorPhoto": true,
-    "weightsPhoto": false,
-    "cardioPhoto": false,
-    "womensPhoto": false,
-    "amenitiesPhoto": false,
-    "customLogo": false
+  "contact": {
+    "note": "Counter / WhatsApp desk par confirm karein"
   },
-  "plans": [
-    { "id": "monthly", "tag": "Standard", "title": "Monthly access", "summary": "Full floor entry for one preferred shift.", "cta": "Ask fee", "featured": false },
-    { "id": "quarterly", "tag": "Recommended", "title": "Quarterly membership", "summary": "Three-month plan with periodic floor check-ins.", "cta": "Get offer", "featured": true },
-    { "id": "women", "tag": "Dedicated", "title": "Women's slot & guidance", "summary": "Confirm separate timings and floor support at desk.", "cta": "Enquire", "featured": false }
-  ],
-  "faq": [
-    { "q": "Do you have separate timings for women?", "a": "Separate timings are available — confirm the exact current batch hours directly with reception on +91 82524 72008." },
-    { "q": "I am a beginner. Will someone guide me?", "a": "Yes. Floor coaches help with machine setup and posture during your initial sessions." },
-    { "q": "Can I visit before joining?", "a": "Yes. Walk in during morning (5:30–11:00 AM) or evening (4:00–10:30 PM) hours, or request a callback." },
-    { "q": "Which amenities are available on-site?", "a": "Amenities and coaching formats are confirmed at reception during your visit so nothing is assumed in advance." },
-    { "q": "How are fees paid?", "a": "Payments are settled at the Ambey Nagar desk; Google Pay, UPI, and cash are supported." }
-  ]
+  "verifiedNote": "Plans, trial slots aur women's batch details ke liye timings.html aur trial.html check karein."
 }
