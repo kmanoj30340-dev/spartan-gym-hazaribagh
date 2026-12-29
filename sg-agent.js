@@ -11,13 +11,12 @@
     phoneClean: "918252472008"
   };
 
-  var roasts = [
-    "Bhai, main Spartan Gym ka AI hoon — dumbbells aur workouts sambhalta hoon, baaki duniya ke masle nahi. Gym ke baare mein kuch pooch!",
-    "Arre yaar, yeh out-of-syllabus hai! Mujhe sirf Spartan Gym ki timings, plans aur trial batane ke liye train kiya gaya hai.",
-    "Haha, nice try! Par main gym receptionist hoon, Google nahi. Membership, timing ya free trial ke baare mein pooch toh turant bataunga.",
-    "Bro, focus! Body banani hai toh gym ke sawal pooch — timings, fees, location ya trial?"
+  var offTopicReplies = [
+    "Haha, yeh mere kaam ke bahar hai! Mujhe sirf Spartan Gym ki jankari dene ke liye banaya gaya hai — timings, plans ya free trial ke baare mein poochiye.",
+    "Main sirf Spartan Gym ka assistant hoon, baaki cheezon ka jawab nahi de paunga. Gym se juda koi bhi sawal ho toh batayein!",
+    "Interesting sawal hai, par main gym desk sambhalta hoon, Google nahi. Timings, location ya membership ke baare mein turant help kar sakta hoon."
   ];
-  var roastIdx = 0;
+  var offIdx = 0;
 
   function hasAny(text, words) {
     for (var i = 0; i < words.length; i++) {
@@ -37,13 +36,13 @@
     var s = raw.toLowerCase().replace(/[?!.,]+/g, " ").replace(/\s+/g, " ").trim();
 
     if (!s) {
-      return { text: "Bataiye, Spartan Gym ke baare mein kya jaanna hai? Timings, location, plans ya free trial?" };
+      return { text: "Bataiye, Spartan Gym ke baare mein kya jaanna hai?" };
     }
 
-    // 1. Greetings & casual openers
+    // 1. Greetings
     if (hasAny(s, ["hi", "hii", "hiii", "hlo", "hello", "hey", "heyy", "namaste", "namaskar", "radhe", "ram ram", "good morning", "good evening", "good afternoon", "kaise ho", "kya haal", "bhai", "bro", "suno", "sun"]) && s.split(" ").length <= 4) {
       return {
-        text: "Hello! Welcome to Spartan Gym, Hazaribagh. Main aapki kya madad kar sakta hoon? Timings, fees, location ya free trial — kuch bhi poochiye!",
+        text: "Hello! Welcome to Spartan Gym. Main aapki kya madad kar sakta hoon? Timings, location, plans ya free trial — kuch bhi poochiye.",
         actions: [
           { label: "Book Free Trial", href: "./trial.html" },
           { label: "Check Timings", href: "./timings.html" }
@@ -54,7 +53,7 @@
     // 2. Thanks / closing
     if (hasAny(s, ["thanks", "thank", "thankyou", "thx", "shukriya", "dhanyawad", "ok", "okay", "accha", "thik", "theek", "bye", "good", "nice", "mast", "badhiya"])) {
       return {
-        text: "Most welcome! Jab bhi gym visit karna ho, free trial book kar sakte hain ya seedha call kar lijiye.",
+        text: "You're welcome! Jab bhi visit karna ho, free trial book kar sakte hain ya desk par call kar lijiye.",
         actions: [
           { label: "Call Desk", href: "tel:" + cfg.phoneClean }
         ]
@@ -75,7 +74,7 @@
     // 4. Location / address
     if (hasAny(s, ["where", "location", "address", "kahan", "kaha", "kidhar", "pelawal", "ambey", "map", "maps", "direction", "directions", "hazaribagh", "rasta"])) {
       return {
-        text: "Spartan Gym ka address hai: " + cfg.location + ". Neeche button se direct location ya call kar sakte hain.",
+        text: "Spartan Gym ka address hai: " + cfg.location + ". Neeche button se direct call ya gym floor dekh sakte hain.",
         actions: [
           { label: "Call for Directions", href: "tel:" + cfg.phoneClean },
           { label: "Explore Gym", href: "./spaces.html" }
@@ -86,7 +85,7 @@
     // 5. Fees / plans / trial / admission
     if (hasAny(s, ["fee", "fees", "price", "plan", "plans", "cost", "paisa", "paise", "charge", "monthly", "quarterly", "yearly", "membership", "discount", "offer", "join", "admission", "trial", "demo", "free"])) {
       return {
-        text: "Exact membership plans aur latest offers desk par confirm kiye jaate hain — aur aap pehle Free Trial le kar gym aur machines khud dekh sakte hain.",
+        text: "Membership plans aur current offers desk par confirm kiye jaate hain. Aap pehle Free Trial le kar gym aur machines khud dekh sakte hain.",
         actions: [
           { label: "Book Free Trial", href: "./trial.html" },
           { label: "Call " + cfg.phone, href: "tel:" + cfg.phoneClean }
@@ -130,13 +129,13 @@
     // 9. About the AI itself
     if (hasAny(s, ["kaun", "kon", "who", "ai", "bot", "agent", "naam", "name", "smart"])) {
       return {
-        text: "Main Spartan Gym ka 24/7 AI Assistant hoon — timings, location, programs aur free trial ke liye aapki help karta hoon. Kya jaanna hai?"
+        text: "Main Spartan Gym ka AI Assistant hoon — timings, location, programs aur free trial ke liye aapki help karta hoon. Kya jaanna hai?"
       };
     }
 
-    // 10. Genuine off-topic -> witty roast
-    var r = roasts[roastIdx % roasts.length];
-    roastIdx += 1;
+    // 10. Genuine off-topic -> light, polite-funny redirect
+    var r = offTopicReplies[offIdx % offTopicReplies.length];
+    offIdx += 1;
     return { text: r };
   }
 
@@ -173,7 +172,7 @@
   panel.className = "sg-panel";
   panel.innerHTML =
     '<div class="sg-hd"><div class="sg-hd-title"><span class="sg-dot"></span><span>Spartan Gym Assistant</span></div><button type="button" class="sg-x" aria-label="Close">×</button></div>' +
-    '<div class="sg-log"><div class="sg-m sg-bot">Namaste! Main Spartan Gym ka AI Assistant hoon. Timings, fees, location ya free trial — jo bhi jaanna ho, poochiye!</div></div>' +
+    '<div class="sg-log"><div class="sg-m sg-bot">Welcome to Spartan Gym! Timings, location, plans ya free trial — kya jaanna chahenge?</div></div>' +
     '<div class="sg-chips">' +
       '<button type="button" class="sg-chip" data-q="Gym ka timing kya hai?">Timings</button>' +
       '<button type="button" class="sg-chip" data-q="Location kahan hai?">Location</button>' +
